@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#e5a95a" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#b46822" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0b0d14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7d59c"/>
+      <stop offset="55%" stop-color="#e5a95a"/>
+      <stop offset="100%" stop-color="#b8732a"/>
+    </linearGradient>
+    <linearGradient id="ivoryGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffaf0"/>
+      <stop offset="100%" stop-color="#dccbb4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep dusk obsidian background -->
+  <rect width="512" height="512" fill="#0b0d14"/>
+  <circle cx="256" cy="240" r="220" fill="url(#halo)"/>
+
+  <!-- Subtle sacred ring -->
+  <circle cx="256" cy="256" r="176" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-opacity="0.38"/>
+
+  <!-- Classic Chariot Wheel base -->
+  <g stroke="url(#goldGrad)" stroke-linecap="round" fill="none">
+    <circle cx="256" cy="368" r="56" stroke-width="6.5" stroke-opacity="0.92"/>
+    <circle cx="256" cy="368" r="14" stroke-width="4.5" fill="#0b0d14"/>
+    <line x1="256" y1="312" x2="256" y2="354" stroke-width="3.5"/>
+    <line x1="256" y1="382" x2="256" y2="424" stroke-width="3.5"/>
+    <line x1="200" y1="368" x2="242" y2="368" stroke-width="3.5"/>
+    <line x1="270" y1="368" x2="312" y2="368" stroke-width="3.5"/>
+    <line x1="216" y1="328" x2="246" y2="358" stroke-width="3"/>
+    <line x1="266" y1="378" x2="296" y2="408" stroke-width="3"/>
+    <line x1="296" y1="328" x2="266" y2="358" stroke-width="3"/>
+    <line x1="246" y1="378" x2="216" y2="408" stroke-width="3"/>
+    <!-- Chariot platform deck -->
+    <path d="M138 334 H374" stroke-width="7" stroke-opacity="0.95"/>
+    <path d="M156 320 H356" stroke-width="2.5" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- Krishna (left/center, serene guiding figure with peacock feather crown) -->
+  <g>
+    <!-- Soft divine halo behind Krishna -->
+    <circle cx="212" cy="192" r="46" fill="#e5a95a" fill-opacity="0.14" stroke="#e5a95a" stroke-width="1.8" stroke-opacity="0.45"/>
+    <!-- Peacock feather -->
+    <path d="M214 156 C224 134, 238 128, 240 138 C242 148, 228 158, 214 162 Z" fill="url(#goldGrad)"/>
+    <circle cx="231" cy="141" r="4" fill="#0b0d14"/>
+    <circle cx="231" cy="141" r="2" fill="#7ec8c8"/>
+    <!-- Crown & head -->
+    <path d="M198 176 L212 152 L226 176 Z" fill="url(#goldGrad)"/>
+    <circle cx="212" cy="194" r="18" fill="url(#goldGrad)"/>
+    <!-- Torso & draped shawl -->
+    <path d="M180 326 L186 244 C188 226, 200 218, 214 218 C228 218, 240 226, 242 244 L248 326 Z" fill="url(#goldGrad)"/>
+    <!-- Raised right hand in abhaya / teaching gesture toward Arjuna -->
+    <path d="M236 244 C252 242, 262 232, 268 218" fill="none" stroke="url(#ivoryGrad)" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="271" cy="212" r="6" fill="url(#ivoryGrad)"/>
+  </g>
+
+  <!-- Arjuna (right, seated/kneeling in reflection holding Gandiva bow) -->
+  <g>
+    <!-- Head slightly bowed toward Krishna -->
+    <path d="M300 184 L310 168 L322 184 Z" fill="url(#ivoryGrad)" fill-opacity="0.9"/>
+    <circle cx="308" cy="202" r="16.5" fill="url(#ivoryGrad)"/>
+    <!-- Torso & kneeling stance -->
+    <path d="M278 326 L286 250 C288 232, 298 224, 312 224 C324 224, 334 234, 336 252 L344 326 Z" fill="url(#ivoryGrad)" fill-opacity="0.92"/>
+    <!-- Classic Gandiva Bow resting upright beside Arjuna -->
+    <path d="M348 164 C378 214, 378 274, 348 324" fill="none" stroke="url(#goldGrad)" stroke-width="5.5" stroke-linecap="round"/>
+    <line x1="348" y1="168" x2="348" y2="320" stroke="#f5efe6" stroke-width="1.8" stroke-opacity="0.65"/>
+  </g>
+</svg>

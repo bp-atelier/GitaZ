@@ -21,6 +21,7 @@ import { ChaptersSheet } from './components/ChaptersSheet';
 import { LanguageSheet } from './components/LanguageSheet';
 import { AboutSheet } from './components/AboutSheet';
 import { ShareSheet } from './components/ShareSheet';
+import { InstallPrompt } from './components/InstallPrompt';
 
 const STORAGE_SAVED_KEY = 'gita_genz_saved_ids';
 const STORAGE_THEME_KEY = 'gita_genz_theme';
@@ -653,6 +654,7 @@ export default function App() {
             />
           )}
         </AnimatePresence>
+        <InstallPrompt />
       </div>
     </MotionConfig>
   );
