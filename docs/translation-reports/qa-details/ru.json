@@ -1,0 +1,4409 @@
+{
+  "lang": "ru",
+  "versesCritical": 1,
+  "versesScript": 27,
+  "versesLatin": 87,
+  "versesReview": 31,
+  "versesDuplicate": 0,
+  "insightsCritical": 0,
+  "insightsScript": 67,
+  "insightsLatin": 222,
+  "insightsReview": 3,
+  "byChapter": {
+    "1": {
+      "critical": 0,
+      "script": 10,
+      "latin": 17,
+      "review": 4
+    },
+    "2": {
+      "critical": 0,
+      "script": 10,
+      "latin": 23,
+      "review": 1
+    },
+    "3": {
+      "critical": 0,
+      "script": 7,
+      "latin": 18,
+      "review": 3
+    },
+    "4": {
+      "critical": 0,
+      "script": 2,
+      "latin": 17,
+      "review": 2
+    },
+    "5": {
+      "critical": 0,
+      "script": 4,
+      "latin": 8,
+      "review": 2
+    },
+    "6": {
+      "critical": 0,
+      "script": 8,
+      "latin": 21,
+      "review": 2
+    },
+    "7": {
+      "critical": 0,
+      "script": 4,
+      "latin": 15,
+      "review": 2
+    },
+    "8": {
+      "critical": 0,
+      "script": 5,
+      "latin": 14,
+      "review": 1
+    },
+    "9": {
+      "critical": 0,
+      "script": 3,
+      "latin": 11,
+      "review": 1
+    },
+    "10": {
+      "critical": 0,
+      "script": 2,
+      "latin": 17,
+      "review": 7
+    },
+    "11": {
+      "critical": 0,
+      "script": 9,
+      "latin": 25,
+      "review": 1
+    },
+    "12": {
+      "critical": 0,
+      "script": 3,
+      "latin": 5,
+      "review": 2
+    },
+    "13": {
+      "critical": 0,
+      "script": 2,
+      "latin": 15,
+      "review": 0
+    },
+    "14": {
+      "critical": 0,
+      "script": 3,
+      "latin": 6,
+      "review": 0
+    },
+    "15": {
+      "critical": 1,
+      "script": 1,
+      "latin": 6,
+      "review": 0
+    },
+    "16": {
+      "critical": 0,
+      "script": 2,
+      "latin": 10,
+      "review": 1
+    },
+    "17": {
+      "critical": 0,
+      "script": 3,
+      "latin": 13,
+      "review": 2
+    },
+    "18": {
+      "critical": 0,
+      "script": 8,
+      "latin": 41,
+      "review": 3
+    }
+  },
+  "criticalIds": [
+    "15-20"
+  ],
+  "scriptIds": [
+    "1-12",
+    "1-18",
+    "1-20",
+    "1-24",
+    "1-31",
+    "1-32",
+    "1-35",
+    "1-36",
+    "1-37",
+    "1-38",
+    "2-8",
+    "2-19",
+    "2-24",
+    "2-25",
+    "2-29",
+    "2-36",
+    "2-45",
+    "2-49",
+    "2-68",
+    "2-70",
+    "3-6",
+    "3-7",
+    "3-24",
+    "3-28",
+    "3-37",
+    "3-39",
+    "3-43",
+    "4-18",
+    "4-27",
+    "5-7",
+    "5-17",
+    "5-19",
+    "5-23",
+    "6-3",
+    "6-10",
+    "6-19",
+    "6-20",
+    "6-28",
+    "6-29",
+    "6-35",
+    "6-38",
+    "7-5",
+    "7-8",
+    "7-13",
+    "7-18",
+    "8-12",
+    "8-20",
+    "8-23",
+    "8-27",
+    "8-28",
+    "9-10",
+    "9-28",
+    "9-34",
+    "10-1",
+    "10-24",
+    "11-2",
+    "11-10",
+    "11-20",
+    "11-26",
+    "11-35",
+    "11-38",
+    "11-44",
+    "11-46",
+    "11-54",
+    "12-5",
+    "12-8",
+    "12-11",
+    "13-12",
+    "13-33",
+    "14-20",
+    "14-25",
+    "14-27",
+    "15-5",
+    "16-1",
+    "16-2",
+    "17-3",
+    "17-7",
+    "17-22",
+    "18-1",
+    "18-16",
+    "18-22",
+    "18-29",
+    "18-34",
+    "18-41",
+    "18-65",
+    "18-77"
+  ],
+  "latinIds": [
+    "1-12",
+    "1-13",
+    "1-15",
+    "1-17",
+    "1-18",
+    "1-23",
+    "1-25",
+    "1-26",
+    "1-27",
+    "1-28",
+    "1-34",
+    "1-35",
+    "1-37",
+    "1-38",
+    "1-41",
+    "1-42",
+    "1-45",
+    "2-6",
+    "2-7",
+    "2-20",
+    "2-24",
+    "2-26",
+    "2-28",
+    "2-29",
+    "2-31",
+    "2-32",
+    "2-39",
+    "2-41",
+    "2-44",
+    "2-46",
+    "2-51",
+    "2-55",
+    "2-57",
+    "2-58",
+    "2-59",
+    "2-60",
+    "2-62",
+    "2-63",
+    "2-65",
+    "2-71",
+    "3-4",
+    "3-6",
+    "3-7",
+    "3-10",
+    "3-11",
+    "3-13",
+    "3-15",
+    "3-19",
+    "3-21",
+    "3-22",
+    "3-30",
+    "3-33",
+    "3-35",
+    "3-36",
+    "3-38",
+    "3-39",
+    "3-40",
+    "3-41",
+    "4-2",
+    "4-5",
+    "4-6",
+    "4-7",
+    "4-12",
+    "4-18",
+    "4-24",
+    "4-25",
+    "4-26",
+    "4-27",
+    "4-28",
+    "4-29",
+    "4-30",
+    "4-34",
+    "4-36",
+    "4-37",
+    "4-40",
+    "5-3",
+    "5-16",
+    "5-17",
+    "5-18",
+    "5-19",
+    "5-24",
+    "5-26",
+    "5-28",
+    "6-2",
+    "6-3",
+    "6-5",
+    "6-6",
+    "6-7",
+    "6-12",
+    "6-16",
+    "6-17",
+    "6-20",
+    "6-22",
+    "6-23",
+    "6-25",
+    "6-26",
+    "6-27",
+    "6-28",
+    "6-31",
+    "6-39",
+    "6-40",
+    "6-44",
+    "6-45",
+    "6-47",
+    "7-1",
+    "7-9",
+    "7-10",
+    "7-11",
+    "7-15",
+    "7-16",
+    "7-17",
+    "7-19",
+    "7-23",
+    "7-24",
+    "7-25",
+    "7-26",
+    "7-27",
+    "7-28",
+    "7-29",
+    "8-5",
+    "8-9",
+    "8-11",
+    "8-12",
+    "8-15",
+    "8-16",
+    "8-17",
+    "8-18",
+    "8-19",
+    "8-20",
+    "8-21",
+    "8-23",
+    "8-26",
+    "8-27",
+    "9-1",
+    "9-5",
+    "9-9",
+    "9-11",
+    "9-16",
+    "9-21",
+    "9-24",
+    "9-25",
+    "9-31",
+    "9-33",
+    "9-34",
+    "10-2",
+    "10-6",
+    "10-13",
+    "10-14",
+    "10-15",
+    "10-16",
+    "10-17",
+    "10-23",
+    "10-24",
+    "10-25",
+    "10-26",
+    "10-27",
+    "10-28",
+    "10-32",
+    "10-33",
+    "10-39",
+    "10-42",
+    "11-1",
+    "11-2",
+    "11-3",
+    "11-4",
+    "11-6",
+    "11-10",
+    "11-13",
+    "11-15",
+    "11-19",
+    "11-21",
+    "11-27",
+    "11-32",
+    "11-35",
+    "11-36",
+    "11-38",
+    "11-39",
+    "11-40",
+    "11-41",
+    "11-42",
+    "11-43",
+    "11-48",
+    "11-49",
+    "11-50",
+    "11-51",
+    "11-54",
+    "12-2",
+    "12-6",
+    "12-7",
+    "12-9",
+    "12-12",
+    "13-2",
+    "13-5",
+    "13-9",
+    "13-11",
+    "13-12",
+    "13-15",
+    "13-16",
+    "13-19",
+    "13-21",
+    "13-22",
+    "13-23",
+    "13-24",
+    "13-27",
+    "13-30",
+    "13-33",
+    "14-1",
+    "14-6",
+    "14-14",
+    "14-15",
+    "14-21",
+    "14-27",
+    "15-4",
+    "15-6",
+    "15-16",
+    "15-17",
+    "15-18",
+    "15-20",
+    "16-2",
+    "16-3",
+    "16-5",
+    "16-9",
+    "16-10",
+    "16-11",
+    "16-12",
+    "16-15",
+    "16-17",
+    "16-21",
+    "17-1",
+    "17-3",
+    "17-6",
+    "17-7",
+    "17-10",
+    "17-13",
+    "17-16",
+    "17-17",
+    "17-18",
+    "17-19",
+    "17-20",
+    "17-23",
+    "17-26",
+    "18-3",
+    "18-5",
+    "18-6",
+    "18-9",
+    "18-10",
+    "18-13",
+    "18-16",
+    "18-20",
+    "18-21",
+    "18-22",
+    "18-23",
+    "18-24",
+    "18-25",
+    "18-26",
+    "18-27",
+    "18-29",
+    "18-30",
+    "18-32",
+    "18-33",
+    "18-34",
+    "18-36",
+    "18-37",
+    "18-39",
+    "18-41",
+    "18-42",
+    "18-49",
+    "18-52",
+    "18-54",
+    "18-56",
+    "18-57",
+    "18-58",
+    "18-59",
+    "18-60",
+    "18-62",
+    "18-69",
+    "18-70",
+    "18-71",
+    "18-72",
+    "18-75",
+    "18-77",
+    "18-78"
+  ],
+  "duplicateGroups": [],
+  "entries": {
+    "1-12": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "合适"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=2.20 (len=286, en=130)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "inner"
+        }
+      ]
+    },
+    "1-13": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=2.87 (len=373, en=130)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tumula-dhvani"
+        }
+      ]
+    },
+    "1-14": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=2.50 (len=387, en=155)"
+        }
+      ]
+    },
+    "1-15": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "resides"
+        }
+      ]
+    },
+    "1-16": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=2.20 (len=275, en=125)"
+        }
+      ]
+    },
+    "1-17": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ank"
+        }
+      ]
+    },
+    "1-18": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "athi, th"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "领导"
+        }
+      ]
+    },
+    "1-20": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "的能量"
+        }
+      ]
+    },
+    "1-23": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "accomplish"
+        }
+      ]
+    },
+    "1-24": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "日被"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "被执行"
+        }
+      ]
+    },
+    "1-25": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tha"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tha"
+        }
+      ]
+    },
+    "1-26": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "maternal"
+        }
+      ]
+    },
+    "1-27": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "test"
+        }
+      ]
+    },
+    "1-28": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Obrashchayas"
+        }
+      ]
+    },
+    "1-31": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "自有"
+        }
+      ]
+    },
+    "1-32": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "揭示"
+        }
+      ]
+    },
+    "1-34": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "discriminate"
+        }
+      ]
+    },
+    "1-35": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Goes"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "掩"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "mask"
+        }
+      ]
+    },
+    "1-36": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "六种"
+        }
+      ]
+    },
+    "1-37": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "自有"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Own"
+        }
+      ]
+    },
+    "1-38": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வே"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "possessions, arki"
+        }
+      ]
+    },
+    "1-41": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "social"
+        }
+      ]
+    },
+    "1-42": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "condicion"
+        }
+      ]
+    },
+    "1-45": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "propia"
+        }
+      ]
+    },
+    "2-6": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "guidance"
+        }
+      ]
+    },
+    "2-7": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Activities, inevitably"
+        }
+      ]
+    },
+    "2-8": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "去除"
+        }
+      ]
+    },
+    "2-19": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "被"
+        }
+      ]
+    },
+    "2-20": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "nor, having, come, into, being, does, He, ever, cease, to"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "vastly"
+        }
+      ]
+    },
+    "2-24": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "不可, 不可不可不可不可"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "let, me, just, write, it, properly"
+        }
+      ]
+    },
+    "2-25": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "不可"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.25 (len=35, en=140)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "称为"
+        }
+      ]
+    },
+    "2-26": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "armed"
+        }
+      ]
+    },
+    "2-28": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "manifest"
+        }
+      ]
+    },
+    "2-29": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "nonetheless"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "认为"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "lived, experience"
+        }
+      ]
+    },
+    "2-31": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "considering"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Righteous"
+        }
+      ]
+    },
+    "2-32": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Circumstances"
+        }
+      ]
+    },
+    "2-36": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "任何"
+        }
+      ]
+    },
+    "2-39": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tha"
+        }
+      ]
+    },
+    "2-41": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "á"
+        }
+      ]
+    },
+    "2-44": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ādhi"
+        }
+      ]
+    },
+    "2-45": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "超越条件的"
+        }
+      ]
+    },
+    "2-46": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "purified"
+        }
+      ]
+    },
+    "2-49": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "远低于"
+        }
+      ]
+    },
+    "2-51": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Birth"
+        }
+      ]
+    },
+    "2-55": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tha"
+        }
+      ]
+    },
+    "2-57": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "undesirable"
+        }
+      ]
+    },
+    "2-58": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "withdraws, organs, from, objects, as, a, tortoise, wholly, limbs, then"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "withdraws"
+        }
+      ]
+    },
+    "2-59": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Ahara"
+        }
+      ]
+    },
+    "2-60": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "organs"
+        }
+      ]
+    },
+    "2-62": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ama"
+        }
+      ]
+    },
+    "2-63": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "air"
+        }
+      ]
+    },
+    "2-65": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "swiftly"
+        }
+      ]
+    },
+    "2-68": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "手臂"
+        }
+      ]
+    },
+    "2-70": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "被打"
+        }
+      ]
+    },
+    "2-71": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "du"
+        }
+      ]
+    },
+    "3-4": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "freely"
+        }
+      ]
+    },
+    "3-6": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "externally"
+        }
+      ]
+    },
+    "3-7": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "organs"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "框架"
+        }
+      ]
+    },
+    "3-10": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "nourishes"
+        }
+      ]
+    },
+    "3-11": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "bhokta"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "nourishes"
+        }
+      ]
+    },
+    "3-13": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "santas"
+        }
+      ]
+    },
+    "3-15": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "vikarma"
+        }
+      ]
+    },
+    "3-19": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "proper"
+        }
+      ]
+    },
+    "3-21": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "subsequently"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "choices"
+        }
+      ]
+    },
+    "3-22": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Yet"
+        }
+      ]
+    },
+    "3-24": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "指引"
+        }
+      ]
+    },
+    "3-26": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.41 (len=150, en=364)"
+        }
+      ]
+    },
+    "3-28": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "手臂"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.44 (len=93, en=213)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "如同"
+        }
+      ]
+    },
+    "3-30": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "entire"
+        }
+      ]
+    },
+    "3-33": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "influence, prak"
+        }
+      ]
+    },
+    "3-35": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "imperfect"
+        }
+      ]
+    },
+    "3-36": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "being, driven"
+        }
+      ]
+    },
+    "3-37": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ]
+    },
+    "3-38": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Viveka"
+        }
+      ]
+    },
+    "3-39": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "称为"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Viveka"
+        }
+      ]
+    },
+    "3-40": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "obscuration"
+        }
+      ]
+    },
+    "3-41": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Vijnana"
+        }
+      ]
+    },
+    "3-43": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "手臂"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.33 (len=137, en=410)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ]
+    },
+    "4-2": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "jar"
+        }
+      ]
+    },
+    "4-5": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Mine"
+        }
+      ]
+    },
+    "4-6": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "voluntarily"
+        }
+      ]
+    },
+    "4-7": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "occur"
+        }
+      ]
+    },
+    "4-12": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Various"
+        }
+      ]
+    },
+    "4-18": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "外在"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "proper"
+        }
+      ]
+    },
+    "4-19": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.38 (len=129, en=336)"
+        }
+      ]
+    },
+    "4-24": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.42 (len=154, en=370)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    },
+    "4-25": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "practitioners"
+        }
+      ]
+    },
+    "4-26": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a, adopt"
+        }
+      ]
+    },
+    "4-27": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ātma-saṁyama-yoga, practices, controlled"
+        }
+      ]
+    },
+    "4-28": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "dravya-yajña, dravya"
+        }
+      ]
+    },
+    "4-29": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "prāṇāyāma, prāṇa, apāna, pūraka, kumbhaka, recaka, appropriate"
+        }
+      ]
+    },
+    "4-30": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "prāṇa, āhāra-saṁyama"
+        }
+      ]
+    },
+    "4-34": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "mud"
+        }
+      ]
+    },
+    "4-36": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "nonetheless"
+        }
+      ]
+    },
+    "4-37": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "are"
+        }
+      ]
+    },
+    "4-40": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "liberation, simultaneously"
+        }
+      ]
+    },
+    "5-3": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "mighty"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=2.06 (len=185, en=90)"
+        }
+      ]
+    },
+    "5-7": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.27 (len=149, en=555)"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "活动"
+        }
+      ]
+    },
+    "5-16": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "i"
+        }
+      ]
+    },
+    "5-17": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "being"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ]
+    },
+    "5-18": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Upadhi"
+        }
+      ]
+    },
+    "5-19": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "condicion"
+        }
+      ]
+    },
+    "5-23": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ]
+    },
+    "5-24": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "brahma-bhūta"
+        }
+      ]
+    },
+    "5-26": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ogi"
+        }
+      ]
+    },
+    "5-28": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "discriminate, discernment"
+        }
+      ]
+    },
+    "6-2": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a, estre"
+        }
+      ]
+    },
+    "6-3": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "称为"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "e"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "称为"
+        }
+      ]
+    },
+    "6-4": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.38 (len=144, en=375)"
+        }
+      ]
+    },
+    "6-5": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "oneself"
+        }
+      ]
+    },
+    "6-6": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "selbst"
+        }
+      ]
+    },
+    "6-7": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ł"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ł"
+        }
+      ]
+    },
+    "6-10": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ]
+    },
+    "6-12": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    },
+    "6-16": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "excessively"
+        }
+      ]
+    },
+    "6-17": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "demands, offered"
+        }
+      ]
+    },
+    "6-19": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "完全"
+        }
+      ]
+    },
+    "6-20": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "pract"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ]
+    },
+    "6-22": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "vượt"
+        }
+      ]
+    },
+    "6-23": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Upādhi, du"
+        }
+      ]
+    },
+    "6-25": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Ah, withdrawal, ādhi"
+        }
+      ]
+    },
+    "6-26": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ā, ī"
+        }
+      ]
+    },
+    "6-27": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ū"
+        }
+      ]
+    },
+    "6-28": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "rendering, service"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ]
+    },
+    "6-29": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ]
+    },
+    "6-31": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "loving, service"
+        }
+      ]
+    },
+    "6-35": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "手臂"
+        }
+      ]
+    },
+    "6-38": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "手臂"
+        }
+      ]
+    },
+    "6-39": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    },
+    "6-40": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tha"
+        }
+      ]
+    },
+    "6-42": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.21 (len=82, en=382)"
+        }
+      ]
+    },
+    "6-44": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "V"
+        }
+      ]
+    },
+    "6-45": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "practitioner"
+        }
+      ]
+    },
+    "6-47": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "perfected"
+        }
+      ]
+    },
+    "7-1": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tha"
+        }
+      ]
+    },
+    "7-2": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.30 (len=147, en=487)"
+        }
+      ]
+    },
+    "7-5": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "手臂"
+        }
+      ]
+    },
+    "7-8": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "的本质"
+        }
+      ]
+    },
+    "7-9": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    },
+    "7-10": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tha"
+        }
+      ]
+    },
+    "7-11": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "best"
+        }
+      ]
+    },
+    "7-13": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "超越"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "物质"
+        }
+      ]
+    },
+    "7-15": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "discriminate, surrender"
+        }
+      ]
+    },
+    "7-16": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "arthārthī, seeking, material, gain, jijnāsu, jñānī"
+        }
+      ]
+    },
+    "7-17": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "exceedingly"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ającego"
+        }
+      ]
+    },
+    "7-18": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "权限"
+        }
+      ]
+    },
+    "7-19": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    },
+    "7-23": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "liberated"
+        }
+      ]
+    },
+    "7-24": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "forget"
+        }
+      ]
+    },
+    "7-25": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "knew, His, true"
+        }
+      ]
+    },
+    "7-26": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sibuk"
+        }
+      ]
+    },
+    "7-27": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "worldly"
+        }
+      ]
+    },
+    "7-28": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "postupno"
+        }
+      ]
+    },
+    "7-29": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "arm"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.31 (len=141, en=451)"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "understanding"
+        }
+      ]
+    },
+    "8-5": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "cultivate"
+        }
+      ]
+    },
+    "8-9": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "meditation"
+        }
+      ]
+    },
+    "8-11": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "nonetheless"
+        }
+      ]
+    },
+    "8-12": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "kali"
+        }
+      ]
+    },
+    "8-15": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "yakta, akṣara, ā"
+        }
+      ]
+    },
+    "8-16": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "within"
+        }
+      ]
+    },
+    "8-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.31 (len=122, en=397)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ā"
+        }
+      ]
+    },
+    "8-18": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "avyakta"
+        }
+      ]
+    },
+    "8-19": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tha"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "bhūtvā, pralīyate, Manifest"
+        }
+      ]
+    },
+    "8-20": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "超越"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "manifested"
+        }
+      ]
+    },
+    "8-21": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "vượt"
+        }
+      ]
+    },
+    "8-23": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "关注"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "effortlessly"
+        }
+      ]
+    },
+    "8-26": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "incarn"
+        }
+      ]
+    },
+    "8-27": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "leaving"
+        }
+      ]
+    },
+    "8-28": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ]
+    },
+    "9-1": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "unu"
+        }
+      ]
+    },
+    "9-5": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "notwithstanding, upon"
+        }
+      ]
+    },
+    "9-9": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "blissful"
+        }
+      ]
+    },
+    "9-10": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "导演"
+        }
+      ]
+    },
+    "9-11": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "seen"
+        }
+      ]
+    },
+    "9-16": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Offering"
+        }
+      ]
+    },
+    "9-21": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "vast"
+        }
+      ]
+    },
+    "9-24": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "benefit"
+        }
+      ]
+    },
+    "9-25": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "corresponding"
+        }
+      ]
+    },
+    "9-28": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ]
+    },
+    "9-31": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "assures, even, a, person, who, once, strayed, but, now, turns"
+        }
+      ]
+    },
+    "9-32": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.26 (len=128, en=488)"
+        }
+      ]
+    },
+    "9-33": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "anitya, duḥkha"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "đầy"
+        }
+      ]
+    },
+    "9-34": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "第九, 瑜伽"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Bhakti-yoga, dhyāna"
+        }
+      ]
+    },
+    "10-1": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "手臂"
+        }
+      ]
+    },
+    "10-2": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "transcends"
+        }
+      ]
+    },
+    "10-6": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "mah-tattva"
+        }
+      ]
+    },
+    "10-13": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "una"
+        }
+      ]
+    },
+    "10-14": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "una, y"
+        }
+      ]
+    },
+    "10-15": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "una, ait"
+        }
+      ]
+    },
+    "10-16": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "una"
+        }
+      ]
+    },
+    "10-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.44 (len=119, en=271)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Ordinary"
+        }
+      ]
+    },
+    "10-21": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.34 (len=119, en=346)"
+        }
+      ]
+    },
+    "10-23": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Shankara, among"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.22 (len=118, en=548)"
+        }
+      ]
+    },
+    "10-24": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Brihaspati, Skanda"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "力量的"
+        }
+      ]
+    },
+    "10-25": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Bhrigu"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.33 (len=137, en=418)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ṁ"
+        }
+      ]
+    },
+    "10-26": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Narada, among, Chitraratha, Kapila"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "represents"
+        }
+      ]
+    },
+    "10-27": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Uccaihsravas, Airavata"
+        }
+      ]
+    },
+    "10-28": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "among, Kandarpa, Vasuki"
+        }
+      ]
+    },
+    "10-31": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=3.35 (len=429, en=128)"
+        }
+      ]
+    },
+    "10-32": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "mere"
+        }
+      ]
+    },
+    "10-33": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "vandva"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.42 (len=135, en=322)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "vandva"
+        }
+      ]
+    },
+    "10-34": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.35 (len=148, en=418)"
+        }
+      ]
+    },
+    "10-39": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "proclaim"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "interconnectedness"
+        }
+      ]
+    },
+    "10-42": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "post"
+        }
+      ]
+    },
+    "11-1": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "pertaining, to"
+        }
+      ]
+    },
+    "11-2": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "超越"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "lotoso"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "vast"
+        }
+      ]
+    },
+    "11-3": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "una, transcend"
+        }
+      ]
+    },
+    "11-4": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "una, ulat, acknowledges"
+        }
+      ]
+    },
+    "11-6": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "na, manifestations, representatives"
+        }
+      ]
+    },
+    "11-10": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "远超任何"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "vastly"
+        }
+      ]
+    },
+    "11-13": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tatra, countless"
+        }
+      ]
+    },
+    "11-15": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "various"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "myriad"
+        }
+      ]
+    },
+    "11-16": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=4.16 (len=433, en=104)"
+        }
+      ]
+    },
+    "11-19": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "inevitably"
+        }
+      ]
+    },
+    "11-20": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "有限"
+        }
+      ]
+    },
+    "11-21": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "face, Remaining"
+        }
+      ]
+    },
+    "11-26": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "都被"
+        }
+      ]
+    },
+    "11-27": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "soldiers"
+        }
+      ]
+    },
+    "11-32": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "seasons"
+        }
+      ]
+    },
+    "11-35": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "面无"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "awe, wonder"
+        }
+      ]
+    },
+    "11-36": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "appropriately"
+        }
+      ]
+    },
+    "11-38": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "是谁"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "inch"
+        }
+      ]
+    },
+    "11-39": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "una"
+        }
+      ]
+    },
+    "11-40": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "una"
+        }
+      ]
+    },
+    "11-41": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "una, renewed"
+        }
+      ]
+    },
+    "11-42": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "una"
+        }
+      ]
+    },
+    "11-43": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "greater"
+        }
+      ]
+    },
+    "11-44": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "五种"
+        }
+      ]
+    },
+    "11-46": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "有限的"
+        }
+      ]
+    },
+    "11-48": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Blagost"
+        }
+      ]
+    },
+    "11-49": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "instrumento"
+        }
+      ]
+    },
+    "11-50": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "novamente"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "saumya-vapu, ule, familiareso"
+        }
+      ]
+    },
+    "11-51": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "upon, seeing"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "overwhelming"
+        }
+      ]
+    },
+    "11-54": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "单一"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "单一"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "supreme, devotion"
+        }
+      ]
+    },
+    "12-2": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "são"
+        }
+      ]
+    },
+    "12-5": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "更大的"
+        }
+      ]
+    },
+    "12-6": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "particular"
+        }
+      ]
+    },
+    "12-7": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "y"
+        }
+      ]
+    },
+    "12-8": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.44 (len=103, en=232)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "超越"
+        }
+      ]
+    },
+    "12-9": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "organ, gratification"
+        }
+      ]
+    },
+    "12-11": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "深受"
+        }
+      ]
+    },
+    "12-12": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "du"
+        }
+      ]
+    },
+    "12-20": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.33 (len=141, en=432)"
+        }
+      ]
+    },
+    "13-2": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "świad"
+        }
+      ]
+    },
+    "13-5": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Vyāsadeva"
+        }
+      ]
+    },
+    "13-9": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "diversion"
+        }
+      ]
+    },
+    "13-11": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "through"
+        }
+      ]
+    },
+    "13-12": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "steadfast"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "二十四"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "stead"
+        }
+      ]
+    },
+    "13-15": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Yet"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Thought"
+        }
+      ]
+    },
+    "13-16": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "že"
+        }
+      ]
+    },
+    "13-19": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "matéria"
+        }
+      ]
+    },
+    "13-21": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "enjoy"
+        }
+      ]
+    },
+    "13-22": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Comfort"
+        }
+      ]
+    },
+    "13-23": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "azor"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "azor, enjoy"
+        }
+      ]
+    },
+    "13-24": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "deeper"
+        }
+      ]
+    },
+    "13-27": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "gya"
+        }
+      ]
+    },
+    "13-30": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "wrought"
+        }
+      ]
+    },
+    "13-33": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "超越"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Material, eyes"
+        }
+      ]
+    },
+    "14-1": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Arjune"
+        }
+      ]
+    },
+    "14-6": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "observing"
+        }
+      ]
+    },
+    "14-14": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "blagodat"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "cultivate"
+        }
+      ]
+    },
+    "14-15": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tel"
+        }
+      ]
+    },
+    "14-20": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "超越"
+        }
+      ]
+    },
+    "14-21": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "guny"
+        }
+      ]
+    },
+    "14-25": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "超越"
+        }
+      ]
+    },
+    "14-27": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "构成"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Godhead"
+        }
+      ]
+    },
+    "15-4": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Puru"
+        }
+      ]
+    },
+    "15-5": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "超越"
+        }
+      ]
+    },
+    "15-6": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Once"
+        }
+      ]
+    },
+    "15-16": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "kṣara, akṣara"
+        }
+      ]
+    },
+    "15-17": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "unsokrashim"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "unsokrashim, nityo, nityānāṁ, cetanaś, cetanānām"
+        }
+      ]
+    },
+    "15-18": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "vastly"
+        }
+      ]
+    },
+    "15-20": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "verse_marker_leak",
+          "detail": "ити гхьятхамамам шастрам идам уктамам майаданadha | этатбуддхьва буддхимансьяаткритакритья ча бхарата ||15-20||"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "adha"
+        }
+      ]
+    },
+    "16-1": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ]
+    },
+    "16-2": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "步进"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "cultivate"
+        }
+      ]
+    },
+    "16-3": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "blissfulness"
+        }
+      ]
+    },
+    "16-5": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "condicion"
+        }
+      ]
+    },
+    "16-9": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "hurts"
+        }
+      ]
+    },
+    "16-10": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "omo"
+        }
+      ]
+    },
+    "16-11": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "pleasure"
+        }
+      ]
+    },
+    "16-12": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Have, a, way"
+        }
+      ]
+    },
+    "16-15": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "palace"
+        }
+      ]
+    },
+    "16-17": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "proper"
+        }
+      ]
+    },
+    "16-18": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.24 (len=112, en=473)"
+        }
+      ]
+    },
+    "16-21": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ought"
+        }
+      ]
+    },
+    "17-1": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.43 (len=168, en=391)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "nevertheless"
+        }
+      ]
+    },
+    "17-3": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "u"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "由其"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "u, quên, lãng"
+        }
+      ]
+    },
+    "17-6": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "possesses"
+        }
+      ]
+    },
+    "17-7": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ণে"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "influenci"
+        }
+      ]
+    },
+    "17-10": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "característica"
+        }
+      ]
+    },
+    "17-13": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "benefits"
+        }
+      ]
+    },
+    "17-16": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ental"
+        }
+      ]
+    },
+    "17-17": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "practitioners"
+        }
+      ]
+    },
+    "17-18": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "practicing, self-discipline"
+        }
+      ]
+    },
+    "17-19": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "true"
+        }
+      ]
+    },
+    "17-20": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "recipients"
+        }
+      ]
+    },
+    "17-22": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "冷"
+        }
+      ]
+    },
+    "17-23": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.27 (len=119, en=438)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "una"
+        }
+      ]
+    },
+    "17-26": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "likewise"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "arma"
+        }
+      ]
+    },
+    "18-1": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "手臂"
+        }
+      ]
+    },
+    "18-3": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ña"
+        }
+      ]
+    },
+    "18-5": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ña, necessary"
+        }
+      ]
+    },
+    "18-6": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ña"
+        }
+      ]
+    },
+    "18-9": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "practitioner, renunciation"
+        }
+      ]
+    },
+    "18-10": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "receiving"
+        }
+      ]
+    },
+    "18-13": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "accomplishing"
+        }
+      ]
+    },
+    "18-16": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "他的"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "intellect"
+        }
+      ]
+    },
+    "18-20": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    },
+    "18-21": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    },
+    "18-22": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "它"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    },
+    "18-23": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    },
+    "18-24": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    },
+    "18-25": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    },
+    "18-26": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.43 (len=145, en=337)"
+        }
+      ]
+    },
+    "18-27": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    },
+    "18-29": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tro"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "如同"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "dhriti"
+        }
+      ]
+    },
+    "18-30": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "pravṛtti, nivṛtti"
+        }
+      ]
+    },
+    "18-32": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Being, covered, by, darkness"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Wrong"
+        }
+      ]
+    },
+    "18-33": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "mục"
+        }
+      ]
+    },
+    "18-34": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "condicion"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "驱动"
+        }
+      ]
+    },
+    "18-36": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "enjoyment"
+        }
+      ]
+    },
+    "18-37": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sattvika"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sattva-guṇ, practices, as, meditation, renunciation"
+        }
+      ]
+    },
+    "18-39": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "pleasure"
+        }
+      ]
+    },
+    "18-40": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=3.71 (len=390, en=105)"
+        }
+      ]
+    },
+    "18-41": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "practitioner"
+        }
+      ]
+    },
+    "18-42": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "cultivate"
+        }
+      ]
+    },
+    "18-49": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Beyond"
+        }
+      ]
+    },
+    "18-52": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "vivikta-sevi, laghu-ashi"
+        }
+      ]
+    },
+    "18-54": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "transcends, sorrow, desire, Serving, Serving-Lord"
+        }
+      ]
+    },
+    "18-56": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "mad-vyapāśrayaḥ, engagé"
+        }
+      ]
+    },
+    "18-57": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Mind-a"
+        }
+      ]
+    },
+    "18-58": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "guide"
+        }
+      ]
+    },
+    "18-59": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "una"
+        }
+      ]
+    },
+    "18-60": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "notwithstanding"
+        }
+      ]
+    },
+    "18-62": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "surrender"
+        }
+      ]
+    },
+    "18-63": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.41 (len=89, en=217)"
+        }
+      ]
+    },
+    "18-65": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "二十四"
+        }
+      ]
+    },
+    "18-69": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "practitioner"
+        }
+      ]
+    },
+    "18-70": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "bring"
+        }
+      ]
+    },
+    "18-71": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "blessed"
+        }
+      ]
+    },
+    "18-72": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tha, listened, ously"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "inquiry"
+        }
+      ]
+    },
+    "18-75": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "paramparā"
+        }
+      ]
+    },
+    "18-77": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "超越"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Viṣvarūpa"
+        }
+      ]
+    },
+    "18-78": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tha"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    }
+  },
+  "uniqueLatinTokenCount": 347,
+  "topLatinTokens": [
+    [
+      "a",
+      22
+    ],
+    [
+      "una",
+      12
+    ],
+    [
+      "tha",
+      10
+    ],
+    [
+      "condicion",
+      4
+    ],
+    [
+      "practitioner",
+      4
+    ],
+    [
+      "cultivate",
+      4
+    ],
+    [
+      "discriminate",
+      3
+    ],
+    [
+      "being",
+      3
+    ],
+    [
+      "vastly",
+      3
+    ],
+    [
+      "nonetheless",
+      3
+    ],
+    [
+      "organs",
+      3
+    ],
+    [
+      "du",
+      3
+    ],
+    [
+      "proper",
+      3
+    ],
+    [
+      "ā",
+      3
+    ],
+    [
+      "among",
+      3
+    ],
+    [
+      "ña",
+      3
+    ],
+    [
+      "inevitably",
+      2
+    ],
+    [
+      "to",
+      2
+    ],
+    [
+      "ādhi",
+      2
+    ],
+    [
+      "withdraws",
+      2
+    ],
+    [
+      "as",
+      2
+    ],
+    [
+      "nourishes",
+      2
+    ],
+    [
+      "Yet",
+      2
+    ],
+    [
+      "Viveka",
+      2
+    ],
+    [
+      "practitioners",
+      2
+    ],
+    [
+      "practices",
+      2
+    ],
+    [
+      "prāṇa",
+      2
+    ],
+    [
+      "ł",
+      2
+    ],
+    [
+      "vượt",
+      2
+    ],
+    [
+      "service",
+      2
+    ],
+    [
+      "surrender",
+      2
+    ],
+    [
+      "true",
+      2
+    ],
+    [
+      "meditation",
+      2
+    ],
+    [
+      "akṣara",
+      2
+    ],
+    [
+      "notwithstanding",
+      2
+    ],
+    [
+      "upon",
+      2
+    ],
+    [
+      "vast",
+      2
+    ],
+    [
+      "transcends",
+      2
+    ],
+    [
+      "y",
+      2
+    ],
+    [
+      "vandva",
+      2
+    ]
+  ]
+}

@@ -20,8 +20,8 @@ import { Sheet } from './Sheet';
  * UPI ID, payee name, and QR image path (`public/upi-qr.png`).
  */
 const ABOUT_CONFIG = {
-  websiteUrl: 'https://your-website.com',
-  githubUrl: 'https://github.com/your-username/gitaz',
+  websiteUrl: 'https://bp-atelier.github.io',
+  githubUrl: 'https://github.com/bp-atelier/GitaZ',
   buyMeACoffeeUrl: 'https://buymeacoffee.com/yourname',
   backdropImage: '/arjuna-krishna-bg.jpg',
   upiQrImage: '/upi-qr.png',

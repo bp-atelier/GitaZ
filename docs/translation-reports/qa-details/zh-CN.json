@@ -1,0 +1,2991 @@
+{
+  "lang": "zh-CN",
+  "versesCritical": 0,
+  "versesScript": 0,
+  "versesLatin": 86,
+  "versesReview": 43,
+  "versesDuplicate": 0,
+  "insightsCritical": 0,
+  "insightsScript": 0,
+  "insightsLatin": 156,
+  "insightsReview": 0,
+  "byChapter": {
+    "1": {
+      "critical": 0,
+      "script": 0,
+      "latin": 19,
+      "review": 0
+    },
+    "2": {
+      "critical": 0,
+      "script": 0,
+      "latin": 18,
+      "review": 5
+    },
+    "3": {
+      "critical": 0,
+      "script": 0,
+      "latin": 18,
+      "review": 4
+    },
+    "4": {
+      "critical": 0,
+      "script": 0,
+      "latin": 15,
+      "review": 2
+    },
+    "5": {
+      "critical": 0,
+      "script": 0,
+      "latin": 2,
+      "review": 2
+    },
+    "6": {
+      "critical": 0,
+      "script": 0,
+      "latin": 5,
+      "review": 4
+    },
+    "7": {
+      "critical": 0,
+      "script": 0,
+      "latin": 12,
+      "review": 2
+    },
+    "8": {
+      "critical": 0,
+      "script": 0,
+      "latin": 10,
+      "review": 1
+    },
+    "9": {
+      "critical": 0,
+      "script": 0,
+      "latin": 9,
+      "review": 2
+    },
+    "10": {
+      "critical": 0,
+      "script": 0,
+      "latin": 19,
+      "review": 6
+    },
+    "11": {
+      "critical": 0,
+      "script": 0,
+      "latin": 12,
+      "review": 1
+    },
+    "12": {
+      "critical": 0,
+      "script": 0,
+      "latin": 1,
+      "review": 2
+    },
+    "13": {
+      "critical": 0,
+      "script": 0,
+      "latin": 8,
+      "review": 2
+    },
+    "14": {
+      "critical": 0,
+      "script": 0,
+      "latin": 8,
+      "review": 5
+    },
+    "15": {
+      "critical": 0,
+      "script": 0,
+      "latin": 6,
+      "review": 0
+    },
+    "16": {
+      "critical": 0,
+      "script": 0,
+      "latin": 5,
+      "review": 1
+    },
+    "17": {
+      "critical": 0,
+      "script": 0,
+      "latin": 10,
+      "review": 2
+    },
+    "18": {
+      "critical": 0,
+      "script": 0,
+      "latin": 25,
+      "review": 2
+    }
+  },
+  "criticalIds": [],
+  "scriptIds": [],
+  "latinIds": [
+    "1-1",
+    "1-3",
+    "1-5",
+    "1-6",
+    "1-7",
+    "1-8",
+    "1-15",
+    "1-17",
+    "1-18",
+    "1-19",
+    "1-20",
+    "1-35",
+    "1-36",
+    "1-40",
+    "1-41",
+    "1-42",
+    "1-43",
+    "1-45",
+    "1-46",
+    "2-1",
+    "2-3",
+    "2-5",
+    "2-12",
+    "2-15",
+    "2-36",
+    "2-41",
+    "2-54",
+    "2-56",
+    "2-64",
+    "2-65",
+    "2-66",
+    "2-67",
+    "2-68",
+    "2-69",
+    "2-70",
+    "2-71",
+    "2-72",
+    "3-1",
+    "3-3",
+    "3-4",
+    "3-5",
+    "3-10",
+    "3-12",
+    "3-13",
+    "3-14",
+    "3-16",
+    "3-21",
+    "3-22",
+    "3-24",
+    "3-29",
+    "3-32",
+    "3-34",
+    "3-35",
+    "3-37",
+    "3-41",
+    "4-1",
+    "4-5",
+    "4-6",
+    "4-8",
+    "4-13",
+    "4-14",
+    "4-15",
+    "4-17",
+    "4-18",
+    "4-27",
+    "4-28",
+    "4-29",
+    "4-33",
+    "4-34",
+    "4-36",
+    "5-11",
+    "5-24",
+    "6-19",
+    "6-25",
+    "6-33",
+    "6-34",
+    "6-35",
+    "7-5",
+    "7-11",
+    "7-13",
+    "7-15",
+    "7-16",
+    "7-17",
+    "7-18",
+    "7-19",
+    "7-20",
+    "7-25",
+    "7-27",
+    "7-28",
+    "8-1",
+    "8-3",
+    "8-4",
+    "8-5",
+    "8-8",
+    "8-14",
+    "8-17",
+    "8-20",
+    "8-22",
+    "8-23",
+    "9-11",
+    "9-12",
+    "9-13",
+    "9-22",
+    "9-23",
+    "9-28",
+    "9-30",
+    "9-31",
+    "9-33",
+    "10-10",
+    "10-11",
+    "10-12",
+    "10-13",
+    "10-14",
+    "10-24",
+    "10-25",
+    "10-26",
+    "10-27",
+    "10-28",
+    "10-29",
+    "10-30",
+    "10-31",
+    "10-33",
+    "10-34",
+    "10-35",
+    "10-36",
+    "10-37",
+    "10-38",
+    "11-11",
+    "11-22",
+    "11-24",
+    "11-25",
+    "11-29",
+    "11-30",
+    "11-33",
+    "11-37",
+    "11-41",
+    "11-42",
+    "11-46",
+    "11-50",
+    "12-1",
+    "13-3",
+    "13-7",
+    "13-9",
+    "13-10",
+    "13-21",
+    "13-32",
+    "13-34",
+    "13-35",
+    "14-3",
+    "14-4",
+    "14-12",
+    "14-13",
+    "14-14",
+    "14-15",
+    "14-20",
+    "14-27",
+    "15-5",
+    "15-7",
+    "15-12",
+    "15-13",
+    "15-17",
+    "15-18",
+    "16-2",
+    "16-4",
+    "16-6",
+    "16-13",
+    "16-22",
+    "17-2",
+    "17-5",
+    "17-18",
+    "17-19",
+    "17-22",
+    "17-23",
+    "17-24",
+    "17-25",
+    "17-26",
+    "17-28",
+    "18-2",
+    "18-14",
+    "18-24",
+    "18-29",
+    "18-30",
+    "18-31",
+    "18-32",
+    "18-33",
+    "18-34",
+    "18-38",
+    "18-39",
+    "18-47",
+    "18-57",
+    "18-61",
+    "18-63",
+    "18-67",
+    "18-68",
+    "18-70",
+    "18-71",
+    "18-72",
+    "18-73",
+    "18-74",
+    "18-75",
+    "18-77",
+    "18-78"
+  ],
+  "duplicateGroups": [],
+  "entries": {
+    "1-1": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Bhagavad, Gita"
+        }
+      ]
+    },
+    "1-3": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "O"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Dhrishtadyumna"
+        }
+      ]
+    },
+    "1-5": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Dhṛṣṭaketu, Cekitāna, Kāśī, Purujiṣ, Kuṇṭibhoja, Śaibya"
+        }
+      ]
+    },
+    "1-6": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Yudhāmanyu, Uttamaujas, Subhadra, Abhimanyu, Draupadī"
+        }
+      ]
+    },
+    "1-7": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "O"
+        }
+      ]
+    },
+    "1-8": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Kaṇṇa, Kṛpa, Aśvatthāma, Vikarṇa, Saumadatti, Jayadratha"
+        }
+      ]
+    },
+    "1-15": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "dhanañjaya"
+        }
+      ]
+    },
+    "1-17": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Dhrishtadyumna, Abhimanyu"
+        }
+      ]
+    },
+    "1-18": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Abhimanyu"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Abhimanyu"
+        }
+      ]
+    },
+    "1-19": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "aligned"
+        }
+      ]
+    },
+    "1-20": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Rama"
+        }
+      ]
+    },
+    "1-35": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Madhusudana"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Madhusudana"
+        }
+      ]
+    },
+    "1-36": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Papa"
+        }
+      ]
+    },
+    "1-40": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Adharma"
+        }
+      ]
+    },
+    "1-41": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Varna-sankara"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Adharma, Varna-sankara, Kula-dharma, Prasādam"
+        }
+      ]
+    },
+    "1-42": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Pinda-dana, Sanātana-dharma"
+        }
+      ]
+    },
+    "1-43": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Kula-dharma, Jati-dharma"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Kula-dharma, Jati-dharma, Prāyaścitta"
+        }
+      ]
+    },
+    "1-45": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "warrior, unarmed"
+        }
+      ]
+    },
+    "1-46": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "kṣema"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "burnout"
+        }
+      ]
+    },
+    "2-1": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Madhusudana"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Madhusūdana"
+        }
+      ]
+    },
+    "2-3": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Parantapa"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Kṣatriya"
+        }
+      ]
+    },
+    "2-5": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "shiny"
+        }
+      ]
+    },
+    "2-12": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "traversing"
+        }
+      ]
+    },
+    "2-15": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "amṛtatva"
+        }
+      ]
+    },
+    "2-36": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "numerous"
+        }
+      ]
+    },
+    "2-41": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "vyavasaya"
+        }
+      ]
+    },
+    "2-54": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sthita-prajña"
+        }
+      ]
+    },
+    "2-56": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "raaga"
+        }
+      ]
+    },
+    "2-64": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "raga-dvesa-vimuktais, tu, visayan, indriyais, caran, atmavasair, vidheyatma, prasadam, adhigacchati"
+        }
+      ]
+    },
+    "2-65": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "prasade, sarva-duhkhana, nam, asyopajayate, prasanna-cetaso, hyasu, buddhih, paryavatiṣṭhate"
+        }
+      ]
+    },
+    "2-66": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "nasti, buddhir, ayuktasya, na, cAyuktasya, bhAvanA, cAbhAvayataḥ, shAntir, ashAntasya, kutaḥ"
+        }
+      ]
+    },
+    "2-67": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "indriyANAM, hi, carataM, yan, mano, nuvidhIyate, tad, asya, harati, prajñAM"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=0.93 (len=138, en=148)"
+        }
+      ]
+    },
+    "2-68": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tasmadyasya, nigRhItAni, sarvaśaḥ, indriyANIndriyarthebhastasya, prajñA, pratiṣṭhitA"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=1.04 (len=137, en=132)"
+        }
+      ]
+    },
+    "2-69": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "yA, niśA, sarva-bhUtAnAM, tAsyAM, jAgarti, saMyamI, yasyAM, bhUtAni, sA, niśaḥ"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=0.93 (len=143, en=153)"
+        }
+      ]
+    },
+    "2-70": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ApUryamANam, achala-pratiṣṭhaM, samudramApaḥ, praviśanti, yadvat, tadvat, kAmA, yaM, sarve, sa"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=0.94 (len=189, en=202)"
+        }
+      ]
+    },
+    "2-71": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "vihAya, kAmAny, aḥ, sarvAn, pumaMś, carati, niḥspRhaḥ, nirmamo, nirahaṅkAraḥ, sa"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=0.94 (len=140, en=149)"
+        }
+      ]
+    },
+    "2-72": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "eṣA, brAhmI, sthitiḥ, nainAM, prApya, vimuhyati, sthitvAsyAntakAle, pi, brahma-nirvANam, ṛcchhati"
+        }
+      ]
+    },
+    "3-1": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "uvAca, jyAyasI, cet, karmaṇas, te, matā, buddhir, tat, kiM, karmaṇi"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=1.07 (len=154, en=144)"
+        }
+      ]
+    },
+    "3-3": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Sāṅkhya-yoga, Karma-yoga"
+        }
+      ]
+    },
+    "3-4": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "abstaining, from, action"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "abruptly"
+        }
+      ]
+    },
+    "3-5": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "even, for, a, moment"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "even"
+        }
+      ]
+    },
+    "3-10": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Prajapati, desires"
+        }
+      ]
+    },
+    "3-12": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "consuming"
+        }
+      ]
+    },
+    "3-13": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Santas"
+        }
+      ]
+    },
+    "3-14": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Yajña-puruṣa"
+        }
+      ]
+    },
+    "3-16": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Karma-yoga, Jñāna-yoga, Bhakti-yoga"
+        }
+      ]
+    },
+    "3-21": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "superior"
+        }
+      ]
+    },
+    "3-22": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.15 (len=42, en=272)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Lila"
+        }
+      ]
+    },
+    "3-24": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Varna-sankara"
+        }
+      ]
+    },
+    "3-26": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.13 (len=46, en=364)"
+        }
+      ]
+    },
+    "3-29": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "deeply"
+        }
+      ]
+    },
+    "3-32": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "discernment"
+        }
+      ]
+    },
+    "3-34": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "naturally"
+        }
+      ]
+    },
+    "3-35": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "svadharma, paradharma"
+        }
+      ]
+    },
+    "3-37": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "kāma, krodha"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Boss"
+        }
+      ]
+    },
+    "3-41": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Vijñāna"
+        }
+      ]
+    },
+    "3-43": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.15 (len=60, en=410)"
+        }
+      ]
+    },
+    "4-1": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Ikṣvāku"
+        }
+      ]
+    },
+    "4-5": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Avidya"
+        }
+      ]
+    },
+    "4-6": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Yoga-maya"
+        }
+      ]
+    },
+    "4-8": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "establishment"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "likewise"
+        }
+      ]
+    },
+    "4-13": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Varna, Sattva-guna, Rajas-guna, Tamas-guna"
+        }
+      ]
+    },
+    "4-14": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Ahankara"
+        }
+      ]
+    },
+    "4-15": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Paramatma"
+        }
+      ]
+    },
+    "4-17": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "servitor"
+        }
+      ]
+    },
+    "4-18": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Nishkama"
+        }
+      ]
+    },
+    "4-19": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.12 (len=41, en=336)"
+        }
+      ]
+    },
+    "4-24": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.14 (len=51, en=370)"
+        }
+      ]
+    },
+    "4-27": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ātma-saṁyama, pratyag-ātmā"
+        }
+      ]
+    },
+    "4-28": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "dravya-yajña, tapas"
+        }
+      ]
+    },
+    "4-29": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "prāṇāyāma, pūraka, recaka, kumbhaka"
+        }
+      ]
+    },
+    "4-33": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Jnana-Yajna"
+        }
+      ]
+    },
+    "4-34": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Pranipata, Pariprashna, Vedaseva"
+        }
+      ]
+    },
+    "4-36": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "humble"
+        }
+      ]
+    },
+    "5-5": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.14 (len=38, en=266)"
+        }
+      ]
+    },
+    "5-7": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.07 (len=37, en=555)"
+        }
+      ]
+    },
+    "5-11": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sad-ācāra"
+        }
+      ]
+    },
+    "5-24": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "anywhere"
+        }
+      ]
+    },
+    "6-4": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.13 (len=48, en=375)"
+        }
+      ]
+    },
+    "6-7": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.16 (len=44, en=283)"
+        }
+      ]
+    },
+    "6-19": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ordinarily"
+        }
+      ]
+    },
+    "6-20": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.13 (len=32, en=247)"
+        }
+      ]
+    },
+    "6-25": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "pratyāhāra"
+        }
+      ]
+    },
+    "6-33": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Kali"
+        }
+      ]
+    },
+    "6-34": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "chaotic, stubborn"
+        }
+      ]
+    },
+    "6-35": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "abhyāsa, vairāgya"
+        }
+      ]
+    },
+    "6-42": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.07 (len=25, en=382)"
+        }
+      ]
+    },
+    "7-2": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.08 (len=40, en=487)"
+        }
+      ]
+    },
+    "7-5": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "apara, para"
+        }
+      ]
+    },
+    "7-11": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "aligned"
+        }
+      ]
+    },
+    "7-13": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "entirety"
+        }
+      ]
+    },
+    "7-15": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "viveka"
+        }
+      ]
+    },
+    "7-16": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "su-kṛtinaḥ"
+        }
+      ]
+    },
+    "7-17": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "steadily"
+        }
+      ]
+    },
+    "7-18": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "noble"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Mahātma"
+        }
+      ]
+    },
+    "7-19": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Vāsudeva"
+        }
+      ]
+    },
+    "7-20": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Vāsudeva"
+        }
+      ]
+    },
+    "7-25": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Yoga-māyā"
+        }
+      ]
+    },
+    "7-27": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "desire, aversion"
+        }
+      ]
+    },
+    "7-28": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Bhakti-yoga"
+        }
+      ]
+    },
+    "7-29": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.10 (len=44, en=451)"
+        }
+      ]
+    },
+    "8-1": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Adhyatma, Adhibhūta, Adhidaiva, Adhiyajña"
+        }
+      ]
+    },
+    "8-3": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "svabhāva, Adhyatma"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Adhyatma"
+        }
+      ]
+    },
+    "8-4": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Adhibhūta, Adhidaiva, Adhiyajña"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Adhibhūta, Adhidaiva, Paramātmā, Adhiyajña"
+        }
+      ]
+    },
+    "8-5": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "smaran"
+        }
+      ]
+    },
+    "8-8": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "pb"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Puruṣam"
+        }
+      ]
+    },
+    "8-14": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ananya-cetāḥ"
+        }
+      ]
+    },
+    "8-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.09 (len=35, en=397)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Satya, Treta, Dvapara, Kali"
+        }
+      ]
+    },
+    "8-20": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "superior, inferior"
+        }
+      ]
+    },
+    "8-22": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "pervaded"
+        }
+      ]
+    },
+    "8-23": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "akti"
+        }
+      ]
+    },
+    "9-1": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.13 (len=47, en=360)"
+        }
+      ]
+    },
+    "9-11": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Jiva"
+        }
+      ]
+    },
+    "9-12": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Rakshasa, Asura"
+        }
+      ]
+    },
+    "9-13": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Daivi, Mahatma, surrender"
+        }
+      ]
+    },
+    "9-22": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Kshema"
+        }
+      ]
+    },
+    "9-23": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "devotion"
+        }
+      ]
+    },
+    "9-28": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "yukta-vairāgya"
+        }
+      ]
+    },
+    "9-30": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "su-durācāraḥ"
+        }
+      ]
+    },
+    "9-31": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "devotee"
+        }
+      ]
+    },
+    "9-32": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.10 (len=51, en=488)"
+        }
+      ]
+    },
+    "9-33": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "anityam, asukham, lokam"
+        }
+      ]
+    },
+    "10-10": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "buddhi-yoga, Buddhi-yoga"
+        }
+      ]
+    },
+    "10-11": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Avidya"
+        }
+      ]
+    },
+    "10-12": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Para-brahma"
+        }
+      ]
+    },
+    "10-13": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Paraṁ"
+        }
+      ]
+    },
+    "10-14": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Paramparā"
+        }
+      ]
+    },
+    "10-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.15 (len=42, en=271)"
+        }
+      ]
+    },
+    "10-21": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.15 (len=52, en=346)"
+        }
+      ]
+    },
+    "10-23": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.09 (len=47, en=548)"
+        }
+      ]
+    },
+    "10-24": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Skanda"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Skanda"
+        }
+      ]
+    },
+    "10-25": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.13 (len=53, en=418)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Oṁ"
+        }
+      ]
+    },
+    "10-26": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Chitraratha"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Chitraratha"
+        }
+      ]
+    },
+    "10-27": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Airavata"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Uccaiḥśravā, Airāvata"
+        }
+      ]
+    },
+    "10-28": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Kandarpa"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Vajra, Kamadhenu, Kandarpa, Vasuki"
+        }
+      ]
+    },
+    "10-29": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "among"
+        }
+      ]
+    },
+    "10-30": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "in, lad"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "lad, Kāla"
+        }
+      ]
+    },
+    "10-31": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "in"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Vāyu"
+        }
+      ]
+    },
+    "10-33": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "in, a, dvandva"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "a"
+        }
+      ]
+    },
+    "10-34": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "in"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.14 (len=57, en=418)"
+        }
+      ]
+    },
+    "10-35": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "in, Bṛhat-sāman, Mārgaśīrṣa"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Bṛhat-sāman"
+        }
+      ]
+    },
+    "10-36": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "in"
+        }
+      ]
+    },
+    "10-37": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "in"
+        }
+      ]
+    },
+    "10-38": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "in"
+        }
+      ]
+    },
+    "10-41": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.14 (len=26, en=187)"
+        }
+      ]
+    },
+    "11-2": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.16 (len=38, en=239)"
+        }
+      ]
+    },
+    "11-11": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "wonder"
+        }
+      ]
+    },
+    "11-22": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "shva"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "shva"
+        }
+      ]
+    },
+    "11-24": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "shnu"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "dhriti"
+        }
+      ]
+    },
+    "11-25": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "kalanala, Kala"
+        }
+      ]
+    },
+    "11-29": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Kala"
+        }
+      ]
+    },
+    "11-30": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Shno"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Kala"
+        }
+      ]
+    },
+    "11-33": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "merely"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "nimitta-mātram"
+        }
+      ]
+    },
+    "11-37": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Mahātmā, Ananta"
+        }
+      ]
+    },
+    "11-41": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Yadava"
+        }
+      ]
+    },
+    "11-42": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Chyuta"
+        }
+      ]
+    },
+    "11-46": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "plenary"
+        }
+      ]
+    },
+    "11-50": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "blind"
+        }
+      ]
+    },
+    "12-1": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Bhakti-Yoga"
+        }
+      ]
+    },
+    "12-8": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.15 (len=35, en=232)"
+        }
+      ]
+    },
+    "12-20": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.10 (len=44, en=432)"
+        }
+      ]
+    },
+    "13-2": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.11 (len=19, en=170)"
+        }
+      ]
+    },
+    "13-3": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.13 (len=25, en=199)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Paramatma"
+        }
+      ]
+    },
+    "13-7": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ahiṃsā"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "habits"
+        }
+      ]
+    },
+    "13-9": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Vairagya"
+        }
+      ]
+    },
+    "13-10": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Asakti"
+        }
+      ]
+    },
+    "13-21": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "desire"
+        }
+      ]
+    },
+    "13-32": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Paramatman"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Paramatman"
+        }
+      ]
+    },
+    "13-34": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Ksetrajna, Ksetra"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Ksetrajna"
+        }
+      ]
+    },
+    "13-35": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Ksetra, Ksetrajna, Antar-prajna"
+        }
+      ]
+    },
+    "14-3": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "womb, Mahat"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Mahat, Kshetra, Kshetra-jña"
+        }
+      ]
+    },
+    "14-4": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Upadhi"
+        }
+      ]
+    },
+    "14-7": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.13 (len=19, en=150)"
+        }
+      ]
+    },
+    "14-8": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.13 (len=22, en=175)"
+        }
+      ]
+    },
+    "14-9": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.15 (len=22, en=146)"
+        }
+      ]
+    },
+    "14-12": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "greed"
+        }
+      ]
+    },
+    "14-13": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.14 (len=25, en=180)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "endeavor, inactive, Tamo-guna"
+        }
+      ]
+    },
+    "14-14": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.15 (len=23, en=156)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Sattva-guna"
+        }
+      ]
+    },
+    "14-15": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Rajas-guna"
+        }
+      ]
+    },
+    "14-20": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Dehi"
+        }
+      ]
+    },
+    "14-27": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Paramātmā"
+        }
+      ]
+    },
+    "15-5": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Raga"
+        }
+      ]
+    },
+    "15-7": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Jiva"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Jiva"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "navigating"
+        }
+      ]
+    },
+    "15-12": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "fires"
+        }
+      ]
+    },
+    "15-13": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Paramatma"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "earth"
+        }
+      ]
+    },
+    "15-17": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Paramatman"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Paramatman"
+        }
+      ]
+    },
+    "15-18": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "superior"
+        }
+      ]
+    },
+    "16-2": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Sattva-guṇa"
+        }
+      ]
+    },
+    "16-4": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Pṛthā"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Āsurī, sampad"
+        }
+      ]
+    },
+    "16-6": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Pṛthā"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "arbitrary"
+        }
+      ]
+    },
+    "16-13": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "GitA, STHITA-PRAJNA"
+        }
+      ]
+    },
+    "16-18": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.09 (len=43, en=473)"
+        }
+      ]
+    },
+    "16-22": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "śreyas"
+        }
+      ]
+    },
+    "17-1": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.14 (len=56, en=391)"
+        }
+      ]
+    },
+    "17-2": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "śraddhā"
+        }
+      ]
+    },
+    "17-5": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ahaṅkāra"
+        }
+      ]
+    },
+    "17-18": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tapas"
+        }
+      ]
+    },
+    "17-19": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Moha"
+        }
+      ]
+    },
+    "17-22": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "appropriate"
+        }
+      ]
+    },
+    "17-23": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Om, Tat, Sat"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.14 (len=60, en=438)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Oṁ, Tat, Sat"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Oṁ, Tat, Sat"
+        }
+      ]
+    },
+    "17-24": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Oṁ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Oṁ"
+        }
+      ]
+    },
+    "17-25": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Tat"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Tat"
+        }
+      ]
+    },
+    "17-26": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sat"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sat, sattva-guṇa, sādhu"
+        }
+      ]
+    },
+    "17-28": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "asat"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "asat"
+        }
+      ]
+    },
+    "18-2": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "selfish"
+        }
+      ]
+    },
+    "18-14": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "various"
+        }
+      ]
+    },
+    "18-24": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "purely"
+        }
+      ]
+    },
+    "18-26": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.12 (len=40, en=337)"
+        }
+      ]
+    },
+    "18-29": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Dhriti"
+        }
+      ]
+    },
+    "18-30": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Pravṛtti, Nivṛtti"
+        }
+      ]
+    },
+    "18-31": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Rāga, Dveṣa"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "noisy"
+        }
+      ]
+    },
+    "18-32": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Avidyā"
+        }
+      ]
+    },
+    "18-33": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Dṛti, Prāṇa, Paramātman"
+        }
+      ]
+    },
+    "18-34": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Attachment"
+        }
+      ]
+    },
+    "18-36": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.12 (len=35, en=287)"
+        }
+      ]
+    },
+    "18-38": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "rajasa"
+        }
+      ]
+    },
+    "18-39": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tāmasa"
+        }
+      ]
+    },
+    "18-47": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "svadharma, paradharma"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "svadharma, paradharma"
+        }
+      ]
+    },
+    "18-57": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Buddhi-Yoga, faithfully"
+        }
+      ]
+    },
+    "18-61": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Supersoul"
+        }
+      ]
+    },
+    "18-63": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "thoroughly"
+        }
+      ]
+    },
+    "18-67": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "commentary"
+        }
+      ]
+    },
+    "18-68": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "devotees"
+        }
+      ]
+    },
+    "18-70": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Jnana-Yajna"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Jnana-Yajna"
+        }
+      ]
+    },
+    "18-71": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "cynicism"
+        }
+      ]
+    },
+    "18-72": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Dhananjaya"
+        }
+      ]
+    },
+    "18-73": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Acyuta"
+        }
+      ]
+    },
+    "18-74": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Vasudeva"
+        }
+      ]
+    },
+    "18-75": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Vyasa, Yogeshwara"
+        }
+      ]
+    },
+    "18-77": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Hari"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Hari"
+        }
+      ]
+    },
+    "18-78": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "wherever"
+        }
+      ]
+    }
+  },
+  "uniqueLatinTokenCount": 354,
+  "topLatinTokens": [
+    [
+      "in",
+      8
+    ],
+    [
+      "Oṁ",
+      5
+    ],
+    [
+      "Tat",
+      5
+    ],
+    [
+      "Abhimanyu",
+      4
+    ],
+    [
+      "Paramatman",
+      4
+    ],
+    [
+      "Madhusudana",
+      3
+    ],
+    [
+      "Varna-sankara",
+      3
+    ],
+    [
+      "Kula-dharma",
+      3
+    ],
+    [
+      "a",
+      3
+    ],
+    [
+      "superior",
+      3
+    ],
+    [
+      "svadharma",
+      3
+    ],
+    [
+      "paradharma",
+      3
+    ],
+    [
+      "Paramatma",
+      3
+    ],
+    [
+      "Jnana-Yajna",
+      3
+    ],
+    [
+      "Adhyatma",
+      3
+    ],
+    [
+      "Adhibhūta",
+      3
+    ],
+    [
+      "Adhidaiva",
+      3
+    ],
+    [
+      "Adhiyajña",
+      3
+    ],
+    [
+      "Jiva",
+      3
+    ],
+    [
+      "Kala",
+      3
+    ],
+    [
+      "Ksetrajna",
+      3
+    ],
+    [
+      "Sat",
+      3
+    ],
+    [
+      "O",
+      2
+    ],
+    [
+      "Dhrishtadyumna",
+      2
+    ],
+    [
+      "aligned",
+      2
+    ],
+    [
+      "Adharma",
+      2
+    ],
+    [
+      "Jati-dharma",
+      2
+    ],
+    [
+      "buddhir",
+      2
+    ],
+    [
+      "sa",
+      2
+    ],
+    [
+      "Karma-yoga",
+      2
+    ],
+    [
+      "even",
+      2
+    ],
+    [
+      "Bhakti-yoga",
+      2
+    ],
+    [
+      "Avidya",
+      2
+    ],
+    [
+      "Sattva-guna",
+      2
+    ],
+    [
+      "Rajas-guna",
+      2
+    ],
+    [
+      "tapas",
+      2
+    ],
+    [
+      "Kali",
+      2
+    ],
+    [
+      "Vāsudeva",
+      2
+    ],
+    [
+      "desire",
+      2
+    ],
+    [
+      "Paramātmā",
+      2
+    ]
+  ]
+}

@@ -1,0 +1,6841 @@
+{
+  "lang": "ml",
+  "versesCritical": 5,
+  "versesScript": 130,
+  "versesLatin": 29,
+  "versesReview": 31,
+  "versesDuplicate": 0,
+  "insightsCritical": 8,
+  "insightsScript": 286,
+  "insightsLatin": 159,
+  "insightsReview": 2,
+  "byChapter": {
+    "1": {
+      "critical": 0,
+      "script": 23,
+      "latin": 9,
+      "review": 1
+    },
+    "2": {
+      "critical": 1,
+      "script": 40,
+      "latin": 25,
+      "review": 2
+    },
+    "3": {
+      "critical": 0,
+      "script": 20,
+      "latin": 8,
+      "review": 2
+    },
+    "4": {
+      "critical": 2,
+      "script": 25,
+      "latin": 4,
+      "review": 1
+    },
+    "5": {
+      "critical": 0,
+      "script": 10,
+      "latin": 3,
+      "review": 3
+    },
+    "6": {
+      "critical": 0,
+      "script": 20,
+      "latin": 17,
+      "review": 3
+    },
+    "7": {
+      "critical": 0,
+      "script": 17,
+      "latin": 13,
+      "review": 2
+    },
+    "8": {
+      "critical": 1,
+      "script": 18,
+      "latin": 6,
+      "review": 1
+    },
+    "9": {
+      "critical": 1,
+      "script": 19,
+      "latin": 7,
+      "review": 2
+    },
+    "10": {
+      "critical": 0,
+      "script": 17,
+      "latin": 1,
+      "review": 6
+    },
+    "11": {
+      "critical": 2,
+      "script": 26,
+      "latin": 17,
+      "review": 1
+    },
+    "12": {
+      "critical": 0,
+      "script": 9,
+      "latin": 6,
+      "review": 1
+    },
+    "13": {
+      "critical": 0,
+      "script": 18,
+      "latin": 6,
+      "review": 0
+    },
+    "14": {
+      "critical": 0,
+      "script": 8,
+      "latin": 10,
+      "review": 2
+    },
+    "15": {
+      "critical": 1,
+      "script": 10,
+      "latin": 4,
+      "review": 0
+    },
+    "16": {
+      "critical": 0,
+      "script": 12,
+      "latin": 12,
+      "review": 1
+    },
+    "17": {
+      "critical": 0,
+      "script": 14,
+      "latin": 12,
+      "review": 2
+    },
+    "18": {
+      "critical": 5,
+      "script": 44,
+      "latin": 15,
+      "review": 3
+    }
+  },
+  "criticalIds": [
+    "2-72",
+    "4-28",
+    "4-42",
+    "8-5",
+    "9-16",
+    "11-8",
+    "11-22",
+    "15-3",
+    "18-19",
+    "18-29",
+    "18-45",
+    "18-56",
+    "18-57"
+  ],
+  "scriptIds": [
+    "1-1",
+    "1-3",
+    "1-5",
+    "1-7",
+    "1-9",
+    "1-10",
+    "1-11",
+    "1-12",
+    "1-13",
+    "1-15",
+    "1-18",
+    "1-19",
+    "1-26",
+    "1-29",
+    "1-35",
+    "1-37",
+    "1-41",
+    "1-42",
+    "1-43",
+    "1-44",
+    "1-45",
+    "1-46",
+    "1-47",
+    "2-1",
+    "2-2",
+    "2-3",
+    "2-6",
+    "2-10",
+    "2-11",
+    "2-15",
+    "2-16",
+    "2-17",
+    "2-18",
+    "2-20",
+    "2-22",
+    "2-23",
+    "2-24",
+    "2-25",
+    "2-29",
+    "2-30",
+    "2-31",
+    "2-32",
+    "2-34",
+    "2-35",
+    "2-37",
+    "2-38",
+    "2-39",
+    "2-40",
+    "2-41",
+    "2-42",
+    "2-43",
+    "2-47",
+    "2-49",
+    "2-51",
+    "2-54",
+    "2-55",
+    "2-57",
+    "2-60",
+    "2-61",
+    "2-63",
+    "2-67",
+    "2-68",
+    "2-71",
+    "3-4",
+    "3-9",
+    "3-11",
+    "3-12",
+    "3-13",
+    "3-15",
+    "3-16",
+    "3-18",
+    "3-20",
+    "3-25",
+    "3-29",
+    "3-32",
+    "3-33",
+    "3-34",
+    "3-35",
+    "3-36",
+    "3-37",
+    "3-38",
+    "3-39",
+    "3-40",
+    "4-1",
+    "4-2",
+    "4-4",
+    "4-7",
+    "4-9",
+    "4-11",
+    "4-12",
+    "4-13",
+    "4-16",
+    "4-18",
+    "4-19",
+    "4-21",
+    "4-22",
+    "4-24",
+    "4-27",
+    "4-28",
+    "4-30",
+    "4-33",
+    "4-35",
+    "4-36",
+    "4-37",
+    "4-39",
+    "4-40",
+    "4-41",
+    "4-42",
+    "5-1",
+    "5-6",
+    "5-7",
+    "5-8",
+    "5-11",
+    "5-12",
+    "5-13",
+    "5-14",
+    "5-21",
+    "5-27",
+    "6-1",
+    "6-2",
+    "6-4",
+    "6-5",
+    "6-9",
+    "6-10",
+    "6-13",
+    "6-14",
+    "6-16",
+    "6-18",
+    "6-27",
+    "6-28",
+    "6-35",
+    "6-36",
+    "6-38",
+    "6-39",
+    "6-42",
+    "6-44",
+    "6-46",
+    "6-47",
+    "7-1",
+    "7-3",
+    "7-5",
+    "7-7",
+    "7-8",
+    "7-9",
+    "7-12",
+    "7-13",
+    "7-16",
+    "7-17",
+    "7-18",
+    "7-19",
+    "7-20",
+    "7-24",
+    "7-26",
+    "7-28",
+    "7-30",
+    "8-1",
+    "8-4",
+    "8-6",
+    "8-8",
+    "8-9",
+    "8-10",
+    "8-11",
+    "8-14",
+    "8-17",
+    "8-18",
+    "8-19",
+    "8-20",
+    "8-22",
+    "8-23",
+    "8-25",
+    "8-26",
+    "8-27",
+    "8-28",
+    "9-2",
+    "9-4",
+    "9-6",
+    "9-7",
+    "9-8",
+    "9-9",
+    "9-10",
+    "9-11",
+    "9-13",
+    "9-17",
+    "9-18",
+    "9-19",
+    "9-21",
+    "9-24",
+    "9-27",
+    "9-29",
+    "9-30",
+    "9-31",
+    "9-33",
+    "10-1",
+    "10-2",
+    "10-3",
+    "10-4",
+    "10-7",
+    "10-12",
+    "10-13",
+    "10-17",
+    "10-20",
+    "10-23",
+    "10-30",
+    "10-31",
+    "10-33",
+    "10-34",
+    "10-37",
+    "10-38",
+    "10-41",
+    "11-1",
+    "11-3",
+    "11-4",
+    "11-6",
+    "11-7",
+    "11-8",
+    "11-12",
+    "11-14",
+    "11-18",
+    "11-20",
+    "11-21",
+    "11-22",
+    "11-25",
+    "11-30",
+    "11-32",
+    "11-33",
+    "11-35",
+    "11-36",
+    "11-38",
+    "11-40",
+    "11-47",
+    "11-48",
+    "11-49",
+    "11-50",
+    "11-52",
+    "11-53",
+    "12-5",
+    "12-6",
+    "12-9",
+    "12-10",
+    "12-11",
+    "12-12",
+    "12-14",
+    "12-18",
+    "12-20",
+    "13-1",
+    "13-2",
+    "13-5",
+    "13-12",
+    "13-13",
+    "13-14",
+    "13-15",
+    "13-16",
+    "13-17",
+    "13-25",
+    "13-26",
+    "13-27",
+    "13-28",
+    "13-29",
+    "13-30",
+    "13-31",
+    "13-32",
+    "13-34",
+    "14-5",
+    "14-7",
+    "14-8",
+    "14-10",
+    "14-17",
+    "14-21",
+    "14-24",
+    "14-26",
+    "15-2",
+    "15-4",
+    "15-5",
+    "15-7",
+    "15-8",
+    "15-11",
+    "15-12",
+    "15-15",
+    "15-19",
+    "15-20",
+    "16-1",
+    "16-3",
+    "16-5",
+    "16-10",
+    "16-11",
+    "16-12",
+    "16-15",
+    "16-16",
+    "16-19",
+    "16-20",
+    "16-22",
+    "16-23",
+    "17-1",
+    "17-6",
+    "17-9",
+    "17-10",
+    "17-11",
+    "17-12",
+    "17-13",
+    "17-14",
+    "17-16",
+    "17-17",
+    "17-20",
+    "17-24",
+    "17-25",
+    "17-27",
+    "18-2",
+    "18-3",
+    "18-5",
+    "18-7",
+    "18-8",
+    "18-9",
+    "18-10",
+    "18-11",
+    "18-16",
+    "18-20",
+    "18-21",
+    "18-23",
+    "18-24",
+    "18-25",
+    "18-26",
+    "18-27",
+    "18-28",
+    "18-29",
+    "18-30",
+    "18-33",
+    "18-34",
+    "18-35",
+    "18-36",
+    "18-37",
+    "18-39",
+    "18-40",
+    "18-42",
+    "18-44",
+    "18-45",
+    "18-46",
+    "18-48",
+    "18-49",
+    "18-53",
+    "18-54",
+    "18-56",
+    "18-61",
+    "18-62",
+    "18-64",
+    "18-66",
+    "18-68",
+    "18-70",
+    "18-72",
+    "18-73",
+    "18-74"
+  ],
+  "latinIds": [
+    "1-2",
+    "1-3",
+    "1-4",
+    "1-21",
+    "1-24",
+    "1-28",
+    "1-36",
+    "1-42",
+    "1-47",
+    "2-2",
+    "2-3",
+    "2-4",
+    "2-5",
+    "2-14",
+    "2-15",
+    "2-21",
+    "2-31",
+    "2-35",
+    "2-36",
+    "2-37",
+    "2-38",
+    "2-39",
+    "2-40",
+    "2-42",
+    "2-43",
+    "2-44",
+    "2-45",
+    "2-46",
+    "2-47",
+    "2-48",
+    "2-49",
+    "2-56",
+    "2-59",
+    "2-67",
+    "3-5",
+    "3-12",
+    "3-15",
+    "3-33",
+    "3-34",
+    "3-35",
+    "3-36",
+    "3-37",
+    "4-9",
+    "4-18",
+    "4-21",
+    "4-39",
+    "5-6",
+    "5-22",
+    "5-28",
+    "6-1",
+    "6-4",
+    "6-5",
+    "6-6",
+    "6-7",
+    "6-8",
+    "6-9",
+    "6-10",
+    "6-11",
+    "6-17",
+    "6-22",
+    "6-34",
+    "6-36",
+    "6-37",
+    "6-38",
+    "6-39",
+    "6-45",
+    "7-3",
+    "7-4",
+    "7-7",
+    "7-13",
+    "7-14",
+    "7-15",
+    "7-16",
+    "7-17",
+    "7-18",
+    "7-19",
+    "7-20",
+    "7-22",
+    "7-24",
+    "8-7",
+    "8-8",
+    "8-9",
+    "8-10",
+    "8-21",
+    "8-25",
+    "9-4",
+    "9-7",
+    "9-9",
+    "9-10",
+    "9-28",
+    "9-30",
+    "9-34",
+    "10-9",
+    "11-5",
+    "11-11",
+    "11-12",
+    "11-14",
+    "11-23",
+    "11-26",
+    "11-29",
+    "11-30",
+    "11-31",
+    "11-38",
+    "11-43",
+    "11-44",
+    "11-45",
+    "11-46",
+    "11-48",
+    "11-49",
+    "11-50",
+    "12-3",
+    "12-5",
+    "12-14",
+    "12-15",
+    "12-18",
+    "12-19",
+    "13-9",
+    "13-14",
+    "13-19",
+    "13-21",
+    "13-32",
+    "13-35",
+    "14-5",
+    "14-6",
+    "14-7",
+    "14-8",
+    "14-9",
+    "14-11",
+    "14-12",
+    "14-18",
+    "14-20",
+    "14-24",
+    "15-3",
+    "15-11",
+    "15-12",
+    "15-17",
+    "16-1",
+    "16-2",
+    "16-3",
+    "16-4",
+    "16-5",
+    "16-10",
+    "16-11",
+    "16-12",
+    "16-13",
+    "16-15",
+    "16-16",
+    "16-17",
+    "17-10",
+    "17-11",
+    "17-12",
+    "17-13",
+    "17-18",
+    "17-19",
+    "17-20",
+    "17-21",
+    "17-23",
+    "17-24",
+    "17-27",
+    "17-28",
+    "18-13",
+    "18-15",
+    "18-21",
+    "18-25",
+    "18-38",
+    "18-39",
+    "18-40",
+    "18-41",
+    "18-47",
+    "18-48",
+    "18-49",
+    "18-53",
+    "18-66",
+    "18-67",
+    "18-68"
+  ],
+  "duplicateGroups": [],
+  "entries": {
+    "1-1": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "কে"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ரும்"
+        }
+      ]
+    },
+    "1-2": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "well-prepared, backup"
+        }
+      ]
+    },
+    "1-3": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ாவ"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "udāra"
+        }
+      ]
+    },
+    "1-4": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "rookie, mistake, credit"
+        }
+      ]
+    },
+    "1-5": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "শ্রেষ্ঠ"
+        }
+      ]
+    },
+    "1-7": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_gu",
+          "detail": "ના"
+        }
+      ]
+    },
+    "1-9": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "নের"
+        }
+      ]
+    },
+    "1-10": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ের"
+        }
+      ]
+    },
+    "1-11": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "分散"
+        }
+      ]
+    },
+    "1-12": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "িত"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "িত"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ன, ண"
+        }
+      ]
+    },
+    "1-13": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "কোলাহ"
+        }
+      ]
+    },
+    "1-15": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "п"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "த்த"
+        }
+      ]
+    },
+    "1-18": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "共同"
+        }
+      ]
+    },
+    "1-19": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "而知"
+        }
+      ]
+    },
+    "1-21": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "situation"
+        }
+      ]
+    },
+    "1-24": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Growth"
+        }
+      ]
+    },
+    "1-26": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "িত"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ]
+    },
+    "1-28": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "situation"
+        }
+      ]
+    },
+    "1-29": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ঙ্গ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ঙ্গ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வே"
+        }
+      ]
+    },
+    "1-32": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=2.06 (len=159, en=77)"
+        }
+      ]
+    },
+    "1-35": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ூ"
+        }
+      ]
+    },
+    "1-36": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "taa"
+        }
+      ]
+    },
+    "1-37": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "影响"
+        }
+      ]
+    },
+    "1-41": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্ষ, ৪১"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "说, 当"
+        }
+      ]
+    },
+    "1-42": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "৪২"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "responsible"
+        }
+      ]
+    },
+    "1-43": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "৪৩"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னால்"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಾಗ"
+        }
+      ]
+    },
+    "1-44": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "৪৪"
+        }
+      ]
+    },
+    "1-45": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "৪৫"
+        }
+      ]
+    },
+    "1-46": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "৪৬"
+        }
+      ]
+    },
+    "1-47": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "৪৭"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "е"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "aal"
+        }
+      ]
+    },
+    "2-1": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "১"
+        }
+      ]
+    },
+    "2-2": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "২"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ரும்போது"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "panic, fear"
+        }
+      ]
+    },
+    "2-3": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "৩"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "self-doubt"
+        }
+      ]
+    },
+    "2-4": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "loyalty, truth"
+        }
+      ]
+    },
+    "2-5": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "shiny, success, winning, at, any, cost, normal"
+        }
+      ]
+    },
+    "2-6": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வே"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "做"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "过度"
+        }
+      ]
+    },
+    "2-10": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ]
+    },
+    "2-11": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ன்ன"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "মান"
+        }
+      ]
+    },
+    "2-14": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ap"
+        }
+      ]
+    },
+    "2-15": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "থে"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ின்"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "superpower"
+        }
+      ]
+    },
+    "2-16": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "共同"
+        }
+      ]
+    },
+    "2-17": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "由"
+        }
+      ]
+    },
+    "2-18": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "বা"
+        }
+      ]
+    },
+    "2-20": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৃ"
+        }
+      ]
+    },
+    "2-21": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "quem"
+        }
+      ]
+    },
+    "2-22": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ার, াকে"
+        }
+      ]
+    },
+    "2-23": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ை"
+        }
+      ]
+    },
+    "2-24": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ার"
+        }
+      ]
+    },
+    "2-25": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "தை"
+        }
+      ]
+    },
+    "2-29": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "தை"
+        }
+      ]
+    },
+    "2-30": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ]
+    },
+    "2-31": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "াজ"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "harm"
+        }
+      ]
+    },
+    "2-32": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "的"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "шат"
+        }
+      ]
+    },
+    "2-34": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னுக்கு"
+        }
+      ]
+    },
+    "2-35": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ನ್ನ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "由"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "thayurl"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "inner, struggle, you, quit, reputation"
+        }
+      ]
+    },
+    "2-36": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "docketed, uncertainty, weakness, them, mic, excuses, steady, action, noise"
+        }
+      ]
+    },
+    "2-37": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "上的"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "indecision, commit"
+        }
+      ]
+    },
+    "2-38": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "而非"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "harma"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "anxiety, level-headed, approach"
+        }
+      ]
+    },
+    "2-39": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ূ"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "yoga-dṛṣṭi, buddhi-yoga, karma-bandha"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Insight, apply, transformative, Learn, then, act, two-step, model"
+        }
+      ]
+    },
+    "2-40": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ாக"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "bhautik, even"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Even, a, small, imperfect, step, on, right, is, never, wasted"
+        }
+      ]
+    },
+    "2-41": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "டுத்து"
+        }
+      ]
+    },
+    "2-42": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வே"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வே"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "shortcut, flashy, shallow, hype"
+        }
+      ]
+    },
+    "2-43": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வே"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Bahireythara, perks, whole, personality, Enough, is, enough"
+        }
+      ]
+    },
+    "2-44": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Dopamine, hit"
+        }
+      ]
+    },
+    "2-45": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Feed, emotional, rollercoaster, control"
+        }
+      ]
+    },
+    "2-46": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=2.27 (len=279, en=123)"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "deep, understanding, surface-level, tips, rules, theory"
+        }
+      ]
+    },
+    "2-47": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "以及"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "work, metrics, biggest, hack"
+        }
+      ]
+    },
+    "2-48": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "win, inflate, loss, break, Nothing, can, rattle, baseline, strength"
+        }
+      ]
+    },
+    "2-49": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ুর"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Clout, paycheque, work, exhausted, Purpose, driver, sustainable"
+        }
+      ]
+    },
+    "2-51": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னு"
+        }
+      ]
+    },
+    "2-54": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৈন"
+        }
+      ]
+    },
+    "2-55": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "সমস্ত"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "সমস্ত"
+        }
+      ]
+    },
+    "2-56": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ni"
+        }
+      ]
+    },
+    "2-57": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால்"
+        }
+      ]
+    },
+    "2-59": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "lost"
+        }
+      ]
+    },
+    "2-60": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ட"
+        }
+      ]
+    },
+    "2-61": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ிய"
+        }
+      ]
+    },
+    "2-63": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্থ"
+        }
+      ]
+    },
+    "2-67": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ন্"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "attention"
+        }
+      ]
+    },
+    "2-68": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্থ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால்"
+        }
+      ]
+    },
+    "2-71": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ন"
+        }
+      ]
+    },
+    "2-72": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.44 (len=99, en=226)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "critical",
+          "code": "replacement_char",
+          "detail": "ഈ ബ്രഹ്മീസ്ഥിതി — ആത്മാവിന്റെ യഥാർത്ഥ സ്വരൂപത്തിൽ നിലകൊള്ളൽ — ഒരു നിമിഷത്തിൽ ലഭിക്കാം, അല്ലെങ്കിൽ കോടിക്കണക്കിന് ജന്മങ്ങൾക്കു ശേഷവും ലഭിക്കാ…"
+        }
+      ]
+    },
+    "3-4": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ొ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ை"
+        }
+      ]
+    },
+    "3-5": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "idle"
+        }
+      ]
+    },
+    "3-9": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্থ, ই"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_or",
+          "detail": "ଙ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্থ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_or",
+          "detail": "ଙ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ிக்க"
+        }
+      ]
+    },
+    "3-11": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "রের"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "ф"
+        }
+      ]
+    },
+    "3-12": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "由"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Devas, bestow, desired, enjoyments, one, who, enjoys, without, offering, is"
+        }
+      ]
+    },
+    "3-13": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಾಗ"
+        }
+      ]
+    },
+    "3-15": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "িত"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Weda"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ార్"
+        }
+      ]
+    },
+    "3-16": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "மு"
+        }
+      ]
+    },
+    "3-18": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "িদ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_misc",
+          "detail": "ས"
+        }
+      ]
+    },
+    "3-20": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "டிய"
+        }
+      ]
+    },
+    "3-25": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ే"
+        }
+      ]
+    },
+    "3-26": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.38 (len=140, en=364)"
+        }
+      ]
+    },
+    "3-29": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಾಗ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ட்டு, ாத"
+        }
+      ]
+    },
+    "3-32": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வே"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வே"
+        }
+      ]
+    },
+    "3-33": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ূ, ৃ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "才是"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "way"
+        }
+      ]
+    },
+    "3-34": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_gu",
+          "detail": "િ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_misc",
+          "detail": "אמ"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "notification, social, media, craving, control, freedom"
+        }
+      ]
+    },
+    "3-35": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ే"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Instagram, copy-paste, authentic, messy-but-real, polished, fake, version, always, better"
+        }
+      ]
+    },
+    "3-36": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಷ್ಟ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ஏதோ"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "evil, unseen, force, frustration, understanding, first, step, to, freedom"
+        }
+      ]
+    },
+    "3-37": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "యు"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "amsara"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Unmet, craving, anger, stuck, in, same, loop, cycle, root, cause"
+        }
+      ]
+    },
+    "3-38": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_gu",
+          "detail": "ને"
+        }
+      ]
+    },
+    "3-39": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால், ைய"
+        }
+      ]
+    },
+    "3-40": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ে"
+        }
+      ]
+    },
+    "3-43": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.38 (len=155, en=410)"
+        }
+      ]
+    },
+    "4-1": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ு"
+        }
+      ]
+    },
+    "4-2": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_misc",
+          "detail": "ាល"
+        }
+      ]
+    },
+    "4-4": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "াস"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "াজার"
+        }
+      ]
+    },
+    "4-7": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "নে"
+        }
+      ]
+    },
+    "4-9": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ty"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ைய"
+        }
+      ]
+    },
+    "4-11": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "শক্তি"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ార్"
+        }
+      ]
+    },
+    "4-12": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ార్"
+        }
+      ]
+    },
+    "4-13": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "িত"
+        }
+      ]
+    },
+    "4-16": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৰ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ிரு"
+        }
+      ]
+    },
+    "4-18": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "থেকে"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "busy, stillness, pause"
+        }
+      ]
+    },
+    "4-19": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "போ"
+        }
+      ]
+    },
+    "4-21": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "শ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "শ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "াল"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "travel"
+        }
+      ]
+    },
+    "4-22": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ತ್ತ"
+        }
+      ]
+    },
+    "4-24": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "拱"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.45 (len=166, en=370)"
+        }
+      ]
+    },
+    "4-27": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "অভ্যাস"
+        }
+      ]
+    },
+    "4-28": {
+      "explanation": [
+        {
+          "severity": "critical",
+          "code": "replacement_char",
+          "detail": "ചിലർ ദ്രവ്യയജ്ഞം — സൽക്കർമ്മങ്ങൾക്കായി സമ്പത്ത് ഉപയോഗിക്കൽ, തപോയജ്ഞം — കഠിന വ്രതങ്ങൾ ഏൽക്കൽ, യോഗയജ്ഞം — ആന്തരിക സംയമനം, സ്വാധ്യായയജ്ഞം — വേദ…"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "টা"
+        }
+      ]
+    },
+    "4-30": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ೊ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "অভ্যাস"
+        }
+      ]
+    },
+    "4-33": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "সমস্ত"
+        }
+      ]
+    },
+    "4-35": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "সমস্ত"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ண"
+        }
+      ]
+    },
+    "4-36": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_misc",
+          "detail": "ის"
+        }
+      ]
+    },
+    "4-37": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வையும்"
+        }
+      ]
+    },
+    "4-39": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "জ্ঞ, ত, পর, সংয, জ্ঞান, লব্ধ, পরা, শান্ত, চির, গ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னு"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "clean"
+        }
+      ]
+    },
+    "4-40": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "stray_danda",
+          "detail": "।/॥"
+        }
+      ]
+    },
+    "4-41": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "stray_danda",
+          "detail": "।/॥"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னால்"
+        }
+      ]
+    },
+    "4-42": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "replacement_char",
+          "detail": "തസ്മാദജ്ഞാനസംഭൂതം ഹൃത്സ്ഥം ജ്ഞാനാസിനാത്മനഃ। ഛിത്ത്വൈനം സംശയം യോഗമാതിഷ്ഠോത്തിഷ്ഠ ഭാരത॥ ആകയാൽ, ഭരതവംശോത്തമ! അജ്ഞാനത്തിൽ നിന്ന് ഉണ്ടായ, ഹൃദയത്ത…"
+        },
+        {
+          "severity": "script",
+          "code": "stray_danda",
+          "detail": "।/॥"
+        }
+      ]
+    },
+    "5-1": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ன்ன"
+        }
+      ]
+    },
+    "5-4": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.44 (len=80, en=181)"
+        }
+      ]
+    },
+    "5-5": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.34 (len=90, en=266)"
+        }
+      ]
+    },
+    "5-6": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "Ар, ам"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "th"
+        }
+      ]
+    },
+    "5-7": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வும்"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.31 (len=174, en=555)"
+        }
+      ]
+    },
+    "5-8": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "টির"
+        }
+      ]
+    },
+    "5-11": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "்க"
+        }
+      ]
+    },
+    "5-12": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಾಗಿ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಾಗಿ"
+        }
+      ]
+    },
+    "5-13": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "由"
+        }
+      ]
+    },
+    "5-14": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_pa",
+          "detail": "ੰ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_gu",
+          "detail": "ં"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ே"
+        }
+      ]
+    },
+    "5-21": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ভোগ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னு"
+        }
+      ]
+    },
+    "5-22": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "expiratio, date, aftertaste"
+        }
+      ]
+    },
+    "5-27": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ]
+    },
+    "5-28": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sthrough"
+        }
+      ]
+    },
+    "6-1": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "eya"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ঙ্গ"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "cheonly"
+        }
+      ]
+    },
+    "6-2": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಂ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "这两者"
+        }
+      ]
+    },
+    "6-4": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "avar, avi"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.35 (len=131, en=375)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Ka, living"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ிற"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "aligned"
+        }
+      ]
+    },
+    "6-5": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வு"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வு"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "own, best, friend, worst, enemy, Self-sabotage, self-liftup"
+        }
+      ]
+    },
+    "6-6": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "train, strongest, ally, unchecked, choice"
+        }
+      ]
+    },
+    "6-7": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.43 (len=121, en=283)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ara"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Impulses, master, steady, deeper, heat, or, cold, praise, cancel, nothing"
+        }
+      ]
+    },
+    "6-8": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ANGEN"
+        }
+      ]
+    },
+    "6-9": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "emotional, maturity, friends, haters, strangers, respect"
+        }
+      ]
+    },
+    "6-10": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "শ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ార్"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "quiet, corner, phone, silent, expectations, zero, reset, space"
+        }
+      ]
+    },
+    "6-11": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "meditation, spot, clean, simple, steady, Fancy, setup, ground, place"
+        }
+      ]
+    },
+    "6-13": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ையும்"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಾಗಿ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ]
+    },
+    "6-14": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "শ"
+        }
+      ]
+    },
+    "6-16": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "তির"
+        }
+      ]
+    },
+    "6-17": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ni"
+        }
+      ]
+    },
+    "6-18": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಾದ"
+        }
+      ]
+    },
+    "6-22": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "flex"
+        }
+      ]
+    },
+    "6-27": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্ল"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_misc",
+          "detail": "ატ"
+        }
+      ]
+    },
+    "6-28": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "নন্দ"
+        }
+      ]
+    },
+    "6-34": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "iman"
+        }
+      ]
+    },
+    "6-35": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "த்தால"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ದ"
+        }
+      ]
+    },
+    "6-36": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "training, inner"
+        }
+      ]
+    },
+    "6-37": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "faith, lost"
+        }
+      ]
+    },
+    "6-38": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ార్"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "slip, worldly, stability-yum, growth, um, lost, practice, drift"
+        }
+      ]
+    },
+    "6-39": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ার্"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_misc",
+          "detail": "ը"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "doubt, sugarcoat, fear, honest, ask, faith"
+        }
+      ]
+    },
+    "6-42": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வே"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.35 (len=134, en=382)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வே"
+        }
+      ]
+    },
+    "6-44": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ার্"
+        }
+      ]
+    },
+    "6-45": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "material"
+        }
+      ]
+    },
+    "6-46": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ঠ"
+        }
+      ]
+    },
+    "6-47": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ే"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "জ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ிரும்"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "的"
+        }
+      ]
+    },
+    "7-1": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ச்ச"
+        }
+      ]
+    },
+    "7-2": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.25 (len=124, en=487)"
+        }
+      ]
+    },
+    "7-3": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ர்கள"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "চ্"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "bigger, question"
+        }
+      ]
+    },
+    "7-4": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "plus"
+        }
+      ]
+    },
+    "7-5": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "যে"
+        }
+      ]
+    },
+    "7-7": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "த்தில்"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sut"
+        }
+      ]
+    },
+    "7-8": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৈনন্দ"
+        }
+      ]
+    },
+    "7-9": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ிய"
+        }
+      ]
+    },
+    "7-12": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால்"
+        }
+      ]
+    },
+    "7-13": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "সমস্ত"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "தம்"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Ordering"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "swings, constant, stimulation, yug"
+        }
+      ]
+    },
+    "7-14": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "aya, apat"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "apat, aya"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "noise"
+        }
+      ]
+    },
+    "7-15": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "aya, apat"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "aya"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Ego-y, harmful, habits"
+        }
+      ]
+    },
+    "7-16": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "শ্রে"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "arthārthī, jijñāsu, jñānī, or"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "or"
+        }
+      ]
+    },
+    "7-17": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "জ্ঞানি, শ্রে"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಂದ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வை"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "ог"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ress"
+        }
+      ]
+    },
+    "7-18": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্ঞান"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಂದ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "değil"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "incer"
+        }
+      ]
+    },
+    "7-19": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্ঞান"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "apat"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ভ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಂತ"
+        }
+      ]
+    },
+    "7-20": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "জ্ঞ, নিয়"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "apat"
+        }
+      ]
+    },
+    "7-22": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "however"
+        }
+      ]
+    },
+    "7-24": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ாத"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ార్"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "nombre"
+        }
+      ]
+    },
+    "7-26": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "সমস্ত"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "త్"
+        }
+      ]
+    },
+    "7-28": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ரும்"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ரும், ாக"
+        }
+      ]
+    },
+    "7-29": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.25 (len=115, en=451)"
+        }
+      ]
+    },
+    "7-30": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৈনন্দ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಿನ"
+        }
+      ]
+    },
+    "8-1": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ুরু"
+        }
+      ]
+    },
+    "8-4": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "শ্রে, ুরু"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "中"
+        }
+      ]
+    },
+    "8-5": {
+      "explanation": [
+        {
+          "severity": "critical",
+          "code": "replacement_char",
+          "detail": "അന്ത്യശ്വാസത്തിൽ കൃഷ്ണചേതനയോടെ �ശരീരം വിടുന്നവൻ പരമാത്മന്റെ ദിവ്യഭാവത്തെ അലക്ഷ്യമായി പ്രാപിക്കുന്നു — ഇതിൽ സംശയമില്ല. 'സ്മരണം' എന്ന വാക്കിന്…"
+        }
+      ]
+    },
+    "8-6": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ুরু"
+        }
+      ]
+    },
+    "8-7": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Anchored"
+        }
+      ]
+    },
+    "8-8": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ুরু"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ুরু"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "не"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "steady, practice, noise, truth, automatically"
+        }
+      ]
+    },
+    "8-9": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ুরু"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ুরু"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ரை"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "து"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "struggle, Something"
+        }
+      ]
+    },
+    "8-10": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ুরু"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ুরু"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_misc",
+          "detail": "ထိ"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "mmm, practice, bhaktiy, final, moment, automatically"
+        }
+      ]
+    },
+    "8-11": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னு"
+        }
+      ]
+    },
+    "8-14": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னு"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னு"
+        }
+      ]
+    },
+    "8-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.44 (len=174, en=397)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ত"
+        }
+      ]
+    },
+    "8-18": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ]
+    },
+    "8-19": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "াম"
+        }
+      ]
+    },
+    "8-20": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ாத"
+        }
+      ]
+    },
+    "8-21": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "avia, avian"
+        }
+      ]
+    },
+    "8-22": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னு"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னு"
+        }
+      ]
+    },
+    "8-23": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ன்ற"
+        }
+      ]
+    },
+    "8-25": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "িত"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Ka"
+        }
+      ]
+    },
+    "8-26": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "க்கும்"
+        }
+      ]
+    },
+    "8-27": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ুন"
+        }
+      ]
+    },
+    "8-28": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "চ্চ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ించ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಾ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "其的"
+        }
+      ]
+    },
+    "9-1": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.42 (len=152, en=360)"
+        }
+      ]
+    },
+    "9-2": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "চ্"
+        }
+      ]
+    },
+    "9-4": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ையும்"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "annt"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ையும்"
+        }
+      ]
+    },
+    "9-6": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ল্প"
+        }
+      ]
+    },
+    "9-7": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "রের, সমস্ত"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ೆಯಿಂದ"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "harma"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "season"
+        }
+      ]
+    },
+    "9-8": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "র, ঐশ, রিক, শ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "త"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "其"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kana",
+          "detail": "の"
+        }
+      ]
+    },
+    "9-9": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "র, নিরাস"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "udāsīna-vat"
+        }
+      ]
+    },
+    "9-10": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "র, নিয়"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "harma"
+        }
+      ]
+    },
+    "9-11": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_gu",
+          "detail": "ને"
+        }
+      ]
+    },
+    "9-13": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ೌ"
+        }
+      ]
+    },
+    "9-16": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "replacement_char",
+          "detail": "ഞാൻ ക്രതുവിയാണ്, ഞാൻ യജ്ഞമാണ്, ഞാൻ സ്വധയാണ്, ഞാൻ ഔഷധമാണ്, ഞാൻ മന്ത്രമാണ്, ഞാനേ അജ്യമാണ്, ഞാൻ അഗ്നിയും ഞാൻ� ഹുതവുമാണ്."
+        }
+      ]
+    },
+    "9-17": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "িত"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "িত"
+        }
+      ]
+    },
+    "9-18": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வு"
+        }
+      ]
+    },
+    "9-19": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "நிலையில்"
+        }
+      ]
+    },
+    "9-21": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ை"
+        }
+      ]
+    },
+    "9-24": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ாம"
+        }
+      ]
+    },
+    "9-27": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ঠ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ையும்"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ு"
+        }
+      ]
+    },
+    "9-28": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "yukta-vairāgya"
+        }
+      ]
+    },
+    "9-29": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ன்ன"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্ত"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ன்ன"
+        }
+      ]
+    },
+    "9-30": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "olarak"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "su-durācāraha"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ொட"
+        }
+      ]
+    },
+    "9-31": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "ма"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ন্ত"
+        }
+      ]
+    },
+    "9-32": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.27 (len=134, en=488)"
+        }
+      ]
+    },
+    "9-33": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ক্ষ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ತ್"
+        }
+      ]
+    },
+    "9-34": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "absolute"
+        }
+      ]
+    },
+    "10-1": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ুল"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_gu",
+          "detail": "ને"
+        }
+      ]
+    },
+    "10-2": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "乃至"
+        }
+      ]
+    },
+    "10-3": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "த்தையும்"
+        }
+      ]
+    },
+    "10-4": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ட்டு"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "整"
+        }
+      ]
+    },
+    "10-7": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "真正地"
+        }
+      ]
+    },
+    "10-9": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "hype"
+        }
+      ]
+    },
+    "10-12": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னு"
+        }
+      ]
+    },
+    "10-13": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ిత"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ిత"
+        }
+      ]
+    },
+    "10-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.42 (len=114, en=271)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "সমস্ত"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ন, ৈন"
+        }
+      ]
+    },
+    "10-20": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "தன்"
+        }
+      ]
+    },
+    "10-21": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.36 (len=123, en=346)"
+        }
+      ]
+    },
+    "10-23": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வு"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.20 (len=112, en=548)"
+        }
+      ]
+    },
+    "10-25": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.25 (len=105, en=418)"
+        }
+      ]
+    },
+    "10-30": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্ল"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_pa",
+          "detail": "ਾ"
+        }
+      ]
+    },
+    "10-31": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "போ"
+        }
+      ]
+    },
+    "10-33": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.34 (len=108, en=322)"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ின்"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "也没有"
+        }
+      ]
+    },
+    "10-34": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৃ"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.33 (len=140, en=418)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৃত, ুরাতন"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ன்"
+        }
+      ]
+    },
+    "10-37": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ட்டு"
+        }
+      ]
+    },
+    "10-38": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "াস"
+        }
+      ]
+    },
+    "10-41": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ண"
+        }
+      ]
+    },
+    "11-1": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "নের"
+        }
+      ]
+    },
+    "11-3": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ச்ச"
+        }
+      ]
+    },
+    "11-4": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্থ"
+        }
+      ]
+    },
+    "11-5": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ncio"
+        }
+      ]
+    },
+    "11-6": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ன்ன"
+        }
+      ]
+    },
+    "11-7": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ]
+    },
+    "11-8": {
+      "explanation": [
+        {
+          "severity": "critical",
+          "code": "replacement_char",
+          "detail": "സാധാരണ മനുഷ്യന്റെ ചകുഷ്സ്സால் ഭഗവാന്റെ വിശ്വരൂപത്തെ കാണാൻ കഴിയില്ല എന്നത് അർജ്ജുനത്തിന് നേരിട്ട് ബോധ്യപ്പെടുത്തിയ ഘട്ടമാണ്. ഭഗവാൻ അർജ്ജുനന് …"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால்"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "是"
+        }
+      ]
+    },
+    "11-11": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "May"
+        }
+      ]
+    },
+    "11-12": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "াস, ষ্টি"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ய"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "De"
+        }
+      ]
+    },
+    "11-14": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "িত, ভ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "UREMENT"
+        }
+      ]
+    },
+    "11-16": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=3.50 (len=364, en=104)"
+        }
+      ]
+    },
+    "11-18": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ুরু"
+        }
+      ]
+    },
+    "11-20": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ைய"
+        }
+      ]
+    },
+    "11-21": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ভ"
+        }
+      ]
+    },
+    "11-22": {
+      "explanation": [
+        {
+          "severity": "critical",
+          "code": "replacement_char",
+          "detail": "രൂദ്രന്മാരും ആദിത്യന്മാരും വസുക്കളും സാധ്യന്മാരും വിശ്വേദേവതകളും — പ്രകൃതിനിയമങ്ങളുടെയോ ശക്തികളുടെയോ അധിഷ്ഠാന ദേവതകളെല്ലാം ���ീശ്വരരൂപം കണ്ട…"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ೆಯ"
+        }
+      ]
+    },
+    "11-23": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "URU"
+        }
+      ]
+    },
+    "11-25": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_misc",
+          "detail": "ს"
+        }
+      ]
+    },
+    "11-26": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ymm"
+        }
+      ]
+    },
+    "11-29": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "momentum"
+        }
+      ]
+    },
+    "11-30": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ையும்"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "tej"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ையும்"
+        }
+      ]
+    },
+    "11-31": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "arth"
+        }
+      ]
+    },
+    "11-32": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ে"
+        }
+      ]
+    },
+    "11-33": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ு"
+        }
+      ]
+    },
+    "11-35": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ভ"
+        }
+      ]
+    },
+    "11-36": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ையும்"
+        }
+      ]
+    },
+    "11-38": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "nio, ā"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্ত"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "整个"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "nio, ā"
+        }
+      ]
+    },
+    "11-40": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ைய"
+        }
+      ]
+    },
+    "11-43": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "guide, greatness, weakness, strength"
+        }
+      ]
+    },
+    "11-44": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "one, unconditional, love, shelter"
+        }
+      ]
+    },
+    "11-45": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Ultimate, truth, soul, fear, natural, a, gentler, form, okay"
+        }
+      ]
+    },
+    "11-46": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Cosmic, infinity, heart, familiar, approachable, face, s, not, a, downgrade"
+        }
+      ]
+    },
+    "11-47": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "রের, নের"
+        }
+      ]
+    },
+    "11-48": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னால்"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "status, checklist, cosmic, vision"
+        }
+      ]
+    },
+    "11-49": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "নের"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Overwhelm, freeze, fear, breathe, familiar, warmth"
+        }
+      ]
+    },
+    "11-50": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_gu",
+          "detail": "્યા"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "saumya-vapuḥ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "bal"
+        }
+      ]
+    },
+    "11-52": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ঠ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "通过这个"
+        }
+      ]
+    },
+    "11-53": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ঠ"
+        }
+      ]
+    },
+    "12-3": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "avyakta, achalam"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "achalam"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "shortcut"
+        }
+      ]
+    },
+    "12-5": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால்"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্ত"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "yak"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "abstract, Bhakti-yog"
+        }
+      ]
+    },
+    "12-6": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ையும்"
+        }
+      ]
+    },
+    "12-9": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ార్, ే"
+        }
+      ]
+    },
+    "12-10": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ঠ, ৈন"
+        }
+      ]
+    },
+    "12-11": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ైన"
+        }
+      ]
+    },
+    "12-12": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৎ"
+        }
+      ]
+    },
+    "12-14": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னு"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "po"
+        }
+      ]
+    },
+    "12-15": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "amar"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "amar"
+        }
+      ]
+    },
+    "12-18": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "и"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Apaman"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি, ঙ্গ"
+        }
+      ]
+    },
+    "12-19": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "illa"
+        }
+      ]
+    },
+    "12-20": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.30 (len=131, en=432)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "শ্রে"
+        }
+      ]
+    },
+    "13-1": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "以及"
+        }
+      ]
+    },
+    "13-2": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வை"
+        }
+      ]
+    },
+    "13-5": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ুন"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ನ್ನ"
+        }
+      ]
+    },
+    "13-9": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "JAR"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "shawliness"
+        }
+      ]
+    },
+    "13-12": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால்"
+        }
+      ]
+    },
+    "13-13": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "న్ని"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "న్ని, ది"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "那种"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால"
+        }
+      ]
+    },
+    "13-14": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ற"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "stered"
+        }
+      ]
+    },
+    "13-15": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "রের"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால்"
+        }
+      ]
+    },
+    "13-16": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "త"
+        }
+      ]
+    },
+    "13-17": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ತ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "త"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ತ"
+        }
+      ]
+    },
+    "13-19": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "map"
+        }
+      ]
+    },
+    "13-21": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "aya"
+        }
+      ]
+    },
+    "13-25": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வினால்"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வினால்"
+        }
+      ]
+    },
+    "13-26": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ாம, த்து"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ன்ன"
+        }
+      ]
+    },
+    "13-27": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ைய"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ைய"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "这两者的"
+        }
+      ]
+    },
+    "13-28": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ]
+    },
+    "13-29": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வினால்"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வினால்"
+        }
+      ]
+    },
+    "13-30": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ]
+    },
+    "13-31": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ண"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ரும்போ"
+        }
+      ]
+    },
+    "13-32": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "materialGuṇas"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ூட"
+        }
+      ]
+    },
+    "13-34": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "மு"
+        }
+      ]
+    },
+    "13-35": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "breakthrough"
+        }
+      ]
+    },
+    "14-5": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ின்"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "KLAR"
+        }
+      ]
+    },
+    "14-6": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.44 (len=128, en=289)"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "KLAR, chase, trap"
+        }
+      ]
+    },
+    "14-7": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "ар"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Restless, ambition, craving, urgency, next, milestone, chase, endless, doing, loop"
+        }
+      ]
+    },
+    "14-8": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "ар"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Inertia, judgment, cloud, brain, fog, procrastination, numbing, out, overwhelm"
+        }
+      ]
+    },
+    "14-9": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "however"
+        }
+      ]
+    },
+    "14-10": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্লান"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "உள்ள"
+        }
+      ]
+    },
+    "14-11": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "alert"
+        }
+      ]
+    },
+    "14-12": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "over-scheduling, anxiety, endless, cravings, intentionally, slow, down"
+        }
+      ]
+    },
+    "14-17": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "而"
+        }
+      ]
+    },
+    "14-18": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "trajectory"
+        }
+      ]
+    },
+    "14-20": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "mental, patterns, fantasy-y, inner, freedom, outer, circumstances"
+        }
+      ]
+    },
+    "14-21": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "以及"
+        }
+      ]
+    },
+    "14-24": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.42 (len=104, en=250)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "কোলা, জ্ঞ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "anchor"
+        }
+      ]
+    },
+    "14-26": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால், ாம"
+        }
+      ]
+    },
+    "15-2": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ண்டு"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kana",
+          "detail": "スタ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_kana",
+          "detail": "スタ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "অভ্যাস, তার"
+        }
+      ]
+    },
+    "15-3": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "replacement_char",
+          "detail": "ഈ ലോകത്തിൽ അതിന്റെ രൂപം അങ്ങനെ ലഭ്യമല്ല; ആദ്യവുമില്ല, അന്തവുമില്ല, നിലയും ഇല്ല. സുദൃഢമായ വേരുകളുള്ള ഈ അശ്വത്ഥവൃക്ഷത്തെ അസംഗരൂപമായ ദൃഢ�ast്രം…"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "ast"
+        }
+      ]
+    },
+    "15-4": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ே"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kana",
+          "detail": "スタ"
+        }
+      ]
+    },
+    "15-5": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "வி"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "விடுப"
+        }
+      ]
+    },
+    "15-7": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "অব"
+        }
+      ]
+    },
+    "15-8": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "অভ্যাস"
+        }
+      ]
+    },
+    "15-11": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "yatanto, py, akṛtātmānaḥ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_misc",
+          "detail": "מע"
+        }
+      ]
+    },
+    "15-12": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ையும்"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "understanding, shloka"
+        }
+      ]
+    },
+    "15-15": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৃ"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ে, ৃ"
+        }
+      ]
+    },
+    "15-17": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "alm"
+        }
+      ]
+    },
+    "15-19": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ே"
+        }
+      ]
+    },
+    "15-20": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "মান"
+        }
+      ]
+    },
+    "16-1": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sampats"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "必要"
+        }
+      ]
+    },
+    "16-2": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sampats"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sampats"
+        }
+      ]
+    },
+    "16-3": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sampats"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "仅"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sampats"
+        }
+      ]
+    },
+    "16-4": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sampats"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sampats"
+        }
+      ]
+    },
+    "16-5": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "是"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sampats"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sampats"
+        }
+      ]
+    },
+    "16-10": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "াম"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Clout, chase"
+        }
+      ]
+    },
+    "16-11": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ள, த்து"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "pleasure"
+        }
+      ]
+    },
+    "16-12": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ை"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "shortcut, comfort"
+        }
+      ]
+    },
+    "16-13": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "loop, balance, Ammamayilulla, shanthi"
+        }
+      ]
+    },
+    "16-15": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "статус"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "flex"
+        }
+      ]
+    },
+    "16-16": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "போது"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "overthinking, comfort, chase"
+        }
+      ]
+    },
+    "16-17": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "performance, applause, checklist"
+        }
+      ]
+    },
+    "16-18": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.34 (len=162, en=473)"
+        }
+      ]
+    },
+    "16-19": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ையும்"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ধান"
+        }
+      ]
+    },
+    "16-20": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ன்ன"
+        }
+      ]
+    },
+    "16-22": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "చ్"
+        }
+      ]
+    },
+    "16-23": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ாக"
+        }
+      ]
+    },
+    "17-1": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.35 (len=137, en=391)"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಜ"
+        }
+      ]
+    },
+    "17-6": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৎ"
+        }
+      ]
+    },
+    "17-9": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ু"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "তির"
+        }
+      ]
+    },
+    "17-10": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "过期"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "food, junk, items"
+        }
+      ]
+    },
+    "17-11": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৌ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "clean, effort, zero, obsession, with, results"
+        }
+      ]
+    },
+    "17-12": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "বা, ৌ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Applause, only, comes, when, you, do, right, because, it's, not"
+        }
+      ]
+    },
+    "17-13": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ঙ্"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "religious, performance, it, leaves, you, stuck, in, inertia, hollow, inside"
+        }
+      ]
+    },
+    "17-14": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால்"
+        }
+      ]
+    },
+    "17-16": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "িয়"
+        }
+      ]
+    },
+    "17-17": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "们"
+        }
+      ]
+    },
+    "17-18": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "adal"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "discipline"
+        }
+      ]
+    },
+    "17-19": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Stubborn, strength, darkness, game"
+        }
+      ]
+    },
+    "17-20": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Vedic"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Right, place, right, time, person, expecting, nothing, back, purest, generosity"
+        }
+      ]
+    },
+    "17-21": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Bhaktiy"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Manasly, keeping, score, or, giving, with, regret, kindness, deal, Strings"
+        }
+      ]
+    },
+    "17-23": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.40 (len=176, en=438)"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "anchor"
+        }
+      ]
+    },
+    "17-24": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ొ"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "intention, effort, aligned"
+        }
+      ]
+    },
+    "17-25": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ছু"
+        }
+      ]
+    },
+    "17-27": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ই"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "consistency"
+        }
+      ]
+    },
+    "17-28": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sincerity, routine"
+        }
+      ]
+    },
+    "18-2": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "து"
+        }
+      ]
+    },
+    "18-3": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "দি"
+        }
+      ]
+    },
+    "18-5": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "থেকে"
+        }
+      ]
+    },
+    "18-7": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "াজ"
+        }
+      ]
+    },
+    "18-8": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "டு"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "理由"
+        }
+      ]
+    },
+    "18-9": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னு"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_kn",
+          "detail": "ಗೆ"
+        }
+      ]
+    },
+    "18-10": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "தெ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "为"
+        }
+      ]
+    },
+    "18-11": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னால்"
+        }
+      ]
+    },
+    "18-13": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "parts"
+        }
+      ]
+    },
+    "18-15": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "those, principles, violating, actions, are"
+        }
+      ]
+    },
+    "18-16": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ারণ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ারণ"
+        }
+      ]
+    },
+    "18-19": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "replacement_char",
+          "detail": "ജ്ഞാനം, കർമം, കർത്താവ് എന്നിവ ഗുണങ്ങളുടെ വ്യത്യാസത്തിനനുസരിച്ച് മൂന്ന് വിധമായി മാത്രമാണ് പ്രഖ്യാപിക്കപ്പെടുന്നത്. ഗുണസംഖ്യാനത്തിൽ (ഗുണങ്ങളുട…"
+        }
+      ]
+    },
+    "18-20": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "stray_danda",
+          "detail": "।/॥"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "রের"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "背后"
+        }
+      ]
+    },
+    "18-21": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "accepting"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ]
+    },
+    "18-23": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_or",
+          "detail": "ଙ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ால்"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্ত"
+        }
+      ]
+    },
+    "18-24": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্ত"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "டிய"
+        }
+      ]
+    },
+    "18-25": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "த்த"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্প"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "responsible"
+        }
+      ]
+    },
+    "18-26": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_misc",
+          "detail": "אמ"
+        }
+      ]
+    },
+    "18-27": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "তির, ্ত"
+        }
+      ]
+    },
+    "18-28": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ার্, স্য"
+        }
+      ]
+    },
+    "18-29": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "னி"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "critical",
+          "code": "replacement_char",
+          "detail": "ധനഞ്ജയ, ബുദ്ധിയിലും ധൃതിയിലും ഗുണങ്ങളുടെ അനുസരിച്ച് മൂന്ന് വിധ ഭേദങ്ങൾ ഉണ്ടെന്ന് ഇപ്പോൾ വിശദമായി കേ�്ക. ജ്ഞാനം, കർമ്മം, കർത്താവ് എന്നീ മൂന്ന…"
+        }
+      ]
+    },
+    "18-30": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ிய"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "தெ"
+        }
+      ]
+    },
+    "18-33": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "্থ"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "த்த"
+        }
+      ]
+    },
+    "18-34": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ாம"
+        }
+      ]
+    },
+    "18-35": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ল্প"
+        }
+      ]
+    },
+    "18-36": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ঙ্গ"
+        }
+      ]
+    },
+    "18-37": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ற"
+        }
+      ]
+    },
+    "18-38": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "scroll, binge, eat, purchase, hangover, Short-term, dopamine, long-term, cost"
+        }
+      ]
+    },
+    "18-39": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ாம"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "Evade, sleep, então, procrastinate, comfort, False, momentum"
+        }
+      ]
+    },
+    "18-40": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ত্ত"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ிய"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৃতি"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ிய"
+        },
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=3.27 (len=343, en=105)"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "restlessness, inertia, three, energies, human, growth, first, step"
+        }
+      ]
+    },
+    "18-41": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "teaching, protecting, building, supporting, roles, naturally, draw, piece, value"
+        }
+      ]
+    },
+    "18-42": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.39 (len=122, en=316)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "াক"
+        }
+      ]
+    },
+    "18-44": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ருக்கும்"
+        }
+      ]
+    },
+    "18-45": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "replacement_char",
+          "detail": "തൻ തൻ സ്വധർമ്മത്തിൽ അഭിരതനായിരിക്കുന്ന മനുഷ്യൻ സിദ്ധി ലഭിക്കുന്നു. തൻ കർമ്മത്തിൽ നിരതനായവൻ എങ്ങനെ ആ സിദ്ധി വിന്ദിക്കുന്നു എന്നോ കേ�ൾക്ക."
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ியாக"
+        }
+      ]
+    },
+    "18-46": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "由阿"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "র্"
+        }
+      ]
+    },
+    "18-47": {
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "highlight, reel, copy, imperfect, honest, follow, grounded"
+        }
+      ]
+    },
+    "18-48": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_misc",
+          "detail": "מע"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "above"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "work, messy, smoke"
+        }
+      ]
+    },
+    "18-49": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ைய"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "best, quiet, self-mastery, approval, hunger, destroy"
+        }
+      ]
+    },
+    "18-53": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "த்த, ற்க"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "த"
+        },
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "force, arrogance, craving, anger, mine-ness"
+        }
+      ]
+    },
+    "18-54": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ைய"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৃ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ే"
+        }
+      ]
+    },
+    "18-56": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ைய"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "critical",
+          "code": "replacement_char",
+          "detail": "എല്ലാ കർമ്മങ്ങളും എപ്പോഴും ചെയ്യുകയും എന്റെ ശരണം സ്വീകരിക്കുകയും ചെയ്യുന്നവൻ — ഇവിടെ 'എപ്പോഴും' എന്നത് ഒരു സമയപരിധിയില്ലാത്ത നിരന്തര സമർപ്പണ…"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "রের"
+        }
+      ]
+    },
+    "18-57": {
+      "explanation": [
+        {
+          "severity": "critical",
+          "code": "replacement_char",
+          "detail": "മനസ്സാൽ സർവ്വകർമ്മങ്ങളും എനിക്ക് സമർപ്പിക്കുക എന്നത് കർമ്മങ്ങളിൽ കർത്തൃത്വത്തിന്റെയും ഫലാസക്തിയുടെയും ആഗ്രഹം ഉപേക്ഷിച്ച്, �ശ്വരാര്പണത്തിന്റെ…"
+        }
+      ]
+    },
+    "18-59": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=2.05 (len=246, en=120)"
+        }
+      ]
+    },
+    "18-61": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "য়া"
+        }
+      ]
+    },
+    "18-62": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "রের"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ান্ন"
+        }
+      ]
+    },
+    "18-64": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_ta",
+          "detail": "ன"
+        }
+      ]
+    },
+    "18-66": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ార్"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "solution"
+        }
+      ]
+    },
+    "18-67": {
+      "explanation": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "truyềnsth, tradition"
+        }
+      ]
+    },
+    "18-68": {
+      "verse": [
+        {
+          "severity": "latin",
+          "code": "latin_in_nonlatin",
+          "detail": "sy"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "লাভ"
+        },
+        {
+          "severity": "script",
+          "code": "foreign_te",
+          "detail": "ార్"
+        }
+      ]
+    },
+    "18-70": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "মাধ্যমে"
+        }
+      ]
+    },
+    "18-72": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "চিত"
+        }
+      ]
+    },
+    "18-73": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ৃ"
+        }
+      ]
+    },
+    "18-74": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_bn",
+          "detail": "ষ্টি"
+        }
+      ]
+    }
+  },
+  "uniqueLatinTokenCount": 472,
+  "topLatinTokens": [
+    [
+      "sampats",
+      9
+    ],
+    [
+      "aya",
+      5
+    ],
+    [
+      "apat",
+      5
+    ],
+    [
+      "fear",
+      4
+    ],
+    [
+      "steady",
+      4
+    ],
+    [
+      "craving",
+      4
+    ],
+    [
+      "or",
+      4
+    ],
+    [
+      "chase",
+      4
+    ],
+    [
+      "truth",
+      3
+    ],
+    [
+      "inner",
+      3
+    ],
+    [
+      "you",
+      3
+    ],
+    [
+      "noise",
+      3
+    ],
+    [
+      "harma",
+      3
+    ],
+    [
+      "a",
+      3
+    ],
+    [
+      "step",
+      3
+    ],
+    [
+      "right",
+      3
+    ],
+    [
+      "is",
+      3
+    ],
+    [
+      "shortcut",
+      3
+    ],
+    [
+      "understanding",
+      3
+    ],
+    [
+      "work",
+      3
+    ],
+    [
+      "strength",
+      3
+    ],
+    [
+      "lost",
+      3
+    ],
+    [
+      "freedom",
+      3
+    ],
+    [
+      "loop",
+      3
+    ],
+    [
+      "clean",
+      3
+    ],
+    [
+      "practice",
+      3
+    ],
+    [
+      "comfort",
+      3
+    ],
+    [
+      "situation",
+      2
+    ],
+    [
+      "responsible",
+      2
+    ],
+    [
+      "cost",
+      2
+    ],
+    [
+      "struggle",
+      2
+    ],
+    [
+      "weakness",
+      2
+    ],
+    [
+      "anxiety",
+      2
+    ],
+    [
+      "imperfect",
+      2
+    ],
+    [
+      "hype",
+      2
+    ],
+    [
+      "emotional",
+      2
+    ],
+    [
+      "control",
+      2
+    ],
+    [
+      "Clout",
+      2
+    ],
+    [
+      "ni",
+      2
+    ],
+    [
+      "one",
+      2
+    ]
+  ]
+}

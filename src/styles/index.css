@@ -1190,6 +1190,10 @@ a:focus-visible {
   font-size: 0.72rem;
   font-weight: 500;
   color: var(--text-secondary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .chapter-result-snippet {
@@ -1245,6 +1249,8 @@ a:focus-visible {
   display: flex;
   align-items: center;
   gap: 12px;
+  min-width: 0;
+  flex: 1;
 }
 
 .chapter-num {
@@ -1254,6 +1260,8 @@ a:focus-visible {
   text-transform: uppercase;
   color: var(--accent);
   min-width: 38px;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .chapter-mood-dot {
@@ -1268,23 +1276,32 @@ a:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 2px;
+  min-width: 0;
+  flex: 1;
 }
 
 .chapter-title {
   font-family: var(--font-serif);
   font-size: 1.15rem;
   font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .chapter-sub {
   font-size: 0.78rem;
   color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .chapter-count {
   font-size: 0.74rem;
   color: var(--text-secondary);
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* Language Picker Sheet */
@@ -1330,16 +1347,28 @@ a:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 2px;
+  min-width: 0;
+  flex: 1;
 }
 
 .lang-native {
   font-size: 0.95rem;
   font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .lang-english {
   font-size: 0.72rem;
   color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lang-check {
+  flex-shrink: 0;
 }
 
 .soon-badge {

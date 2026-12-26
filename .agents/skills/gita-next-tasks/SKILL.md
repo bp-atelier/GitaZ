@@ -5,6 +5,8 @@ description: Continue building the GitaZ app (formerly gita-genz) through its fi
 
 # GitaZ — Next Tasks Continuation Roadmap
 
+> **ACTIVE GATE (read first):** All 20 new translated languages currently **FAIL** quality/accuracy QA (see `docs/TRANSLATION_QA_MASTER_PLAN.md` and `docs/translation-reports/qa-summary.md`). Do **NOT** start Phase 5 (PWA & Offline) or deploy live to GitHub Pages (`https://github.com/bp-atelier/GitaZ` → `https://bp-atelier.github.io/GitaZ/`) until all 20 translated languages pass **Gate 1 (`audit-translations.mjs --strict` + `validate-lang.mjs --strict`), Gate 2 (full chapter-by-chapter semantic & glossary review of all 701 verses + 701 insights), and Gate 3 (proofreader + visual QA)**. Leave `available: true` as-is during development (no "coming soon" badges needed).
+
 Follow this phased plan to evolve the app into **GitaZ** while preserving the warm-dusk editorial minimalist aesthetic, accessibility guarantees, and stutter-free performance.
 
 ## Completed Baseline

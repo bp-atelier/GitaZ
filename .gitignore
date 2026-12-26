@@ -10,9 +10,10 @@ dist-ssr/
 .env.local
 .env.*.local
 
-# Logs
+# Logs & local model scratch configs
 *.log
 npm-debug.log*
+translateLocal.txt
 
 # OS / Editor files
 .DS_Store

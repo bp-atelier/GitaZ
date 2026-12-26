@@ -1,0 +1,715 @@
+{
+  "lang": "es",
+  "versesCritical": 10,
+  "versesScript": 3,
+  "versesLatin": 0,
+  "versesReview": 27,
+  "versesDuplicate": 0,
+  "insightsCritical": 0,
+  "insightsScript": 9,
+  "insightsLatin": 0,
+  "insightsReview": 14,
+  "byChapter": {
+    "1": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 2
+    },
+    "2": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 2
+    },
+    "3": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 3
+    },
+    "4": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 3
+    },
+    "5": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 2
+    },
+    "6": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 3
+    },
+    "7": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 4
+    },
+    "8": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 1
+    },
+    "9": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 2
+    },
+    "10": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 6
+    },
+    "11": {
+      "critical": 0,
+      "script": 2,
+      "latin": 0,
+      "review": 2
+    },
+    "12": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 1
+    },
+    "13": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 1
+    },
+    "14": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 0
+    },
+    "15": {
+      "critical": 1,
+      "script": 2,
+      "latin": 0,
+      "review": 0
+    },
+    "16": {
+      "critical": 9,
+      "script": 1,
+      "latin": 0,
+      "review": 3
+    },
+    "17": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 2
+    },
+    "18": {
+      "critical": 0,
+      "script": 3,
+      "latin": 0,
+      "review": 4
+    }
+  },
+  "criticalIds": [
+    "15-20",
+    "16-1",
+    "16-2",
+    "16-3",
+    "16-4",
+    "16-5",
+    "16-6",
+    "16-7",
+    "16-8",
+    "16-9"
+  ],
+  "scriptIds": [
+    "1-16",
+    "4-6",
+    "5-9",
+    "7-12",
+    "11-6",
+    "11-54",
+    "15-11",
+    "15-16",
+    "16-16",
+    "18-6",
+    "18-9",
+    "18-12"
+  ],
+  "latinIds": [],
+  "duplicateGroups": [],
+  "entries": {
+    "1-16": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "а"
+        }
+      ]
+    },
+    "1-41": {
+      "genzTake": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "truly"
+        }
+      ]
+    },
+    "1-44": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "those, whose"
+        }
+      ]
+    },
+    "2-42": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "whose, ignorance, These, wisdom, nothing, beyond"
+        }
+      ]
+    },
+    "2-43": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=1.87 (len=191, en=102)"
+        }
+      ]
+    },
+    "3-4": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=1.95 (len=253, en=130)"
+        }
+      ]
+    },
+    "3-11": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=1.91 (len=229, en=120)"
+        }
+      ]
+    },
+    "3-43": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.48 (len=198, en=410)"
+        }
+      ]
+    },
+    "4-6": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "角色"
+        }
+      ]
+    },
+    "4-8": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "righteous"
+        }
+      ]
+    },
+    "4-16": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "which"
+        }
+      ]
+    },
+    "4-19": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "whose"
+        }
+      ]
+    },
+    "5-3": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=2.11 (len=190, en=90)"
+        }
+      ]
+    },
+    "5-7": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.34 (len=186, en=555)"
+        }
+      ]
+    },
+    "5-9": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "弃弃弃"
+        }
+      ]
+    },
+    "6-19": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=3.69 (len=624, en=169)"
+        }
+      ]
+    },
+    "6-41": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "righteous"
+        }
+      ]
+    },
+    "6-42": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.37 (len=141, en=382)"
+        }
+      ]
+    },
+    "7-2": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.27 (len=132, en=487)"
+        }
+      ]
+    },
+    "7-11": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "righteous"
+        }
+      ]
+    },
+    "7-12": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "源头"
+        }
+      ]
+    },
+    "7-20": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "whose"
+        }
+      ]
+    },
+    "7-29": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.27 (len=122, en=451)"
+        }
+      ]
+    },
+    "8-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.35 (len=140, en=397)"
+        }
+      ]
+    },
+    "9-22": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "through"
+        }
+      ]
+    },
+    "9-32": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.38 (len=185, en=488)"
+        }
+      ]
+    },
+    "10-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.45 (len=123, en=271)"
+        }
+      ]
+    },
+    "10-21": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.48 (len=165, en=346)"
+        }
+      ]
+    },
+    "10-23": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.32 (len=174, en=548)"
+        }
+      ]
+    },
+    "10-25": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.43 (len=178, en=418)"
+        }
+      ]
+    },
+    "10-31": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=3.34 (len=428, en=128)"
+        }
+      ]
+    },
+    "10-34": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.47 (len=197, en=418)"
+        }
+      ]
+    },
+    "11-6": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "代表"
+        }
+      ]
+    },
+    "11-16": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=4.02 (len=418, en=104)"
+        }
+      ]
+    },
+    "11-21": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=3.28 (len=505, en=154)"
+        }
+      ]
+    },
+    "11-54": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "获得"
+        }
+      ]
+    },
+    "12-20": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.38 (len=164, en=432)"
+        }
+      ]
+    },
+    "13-27": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "neither"
+        }
+      ]
+    },
+    "15-11": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "所谓的"
+        }
+      ]
+    },
+    "15-16": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "那个"
+        }
+      ]
+    },
+    "15-20": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "verse_marker_leak",
+          "detail": "ITÍ guhyatamam śāstram idam uktaṁ mayānagha | etad buddhvā buddhimān syāt kṛtakṛtyaś ca Bhārata ||15-20||"
+        }
+      ]
+    },
+    "16-1": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "verse_marker_leak",
+          "detail": "Śrībhagavān uvāca | abhayaṁ sattva-saṁśuddhir jñāna-yoga-vyavasthitir | dānaṁ damaś ca yajñaś ca svādhyāyas tapa ārjavam ||16-1||"
+        }
+      ]
+    },
+    "16-2": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "verse_marker_leak",
+          "detail": "ahiṁsā satyam akrodhas tyāgaḥ śāntir apaiśunam | dayā bhūteṣv aloluptvaṁ mārdavaṁ hrīr acāpalam ||16-2||"
+        }
+      ]
+    },
+    "16-3": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "verse_marker_leak",
+          "detail": "tejaḥ kṣamā dhṛtiḥ śaucam adroho nāti-mānitā | bhavanti sampadaṁ daivīm abhijātasya Bhārata ||16-3||"
+        }
+      ]
+    },
+    "16-4": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "verse_marker_leak",
+          "detail": "dambho darpo'bhimānaś ca krodhaḥ pāruṣyam eva ca | ajñānaṁ cābhijātasya Pārtha sampadām āsurīm ||16-4||"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.47 (len=103, en=217)"
+        }
+      ]
+    },
+    "16-5": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "verse_marker_leak",
+          "detail": "daivī sampad vimokṣāya nibandhāyāsurī matā | mā śucaḥ sampadaṁ daivīm abhijāto'si Pāṇḍava ||16-5||"
+        }
+      ]
+    },
+    "16-6": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "verse_marker_leak",
+          "detail": "dvau bhūta-sargau loke'smin daiva āsura eva ca | daivo vistaraśaḥ prokta āsuraṁ pārtha me śṛṇu ||16-6||"
+        }
+      ]
+    },
+    "16-7": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "verse_marker_leak",
+          "detail": "pravṛttiṁ ca nivṛttiṁ ca janā na vidur āsurāḥ | na śaucaṁ nāpi cācāro na satyaṁ teṣu vidyate ||16-7||"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "16-8": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "verse_marker_leak",
+          "detail": "asatyam apratiṣṭhaṁ te jagad āhur anīśvaram | parasparasaṁbhūtaṁ kim anyat kāma-haitukam ||16-8||"
+        }
+      ]
+    },
+    "16-9": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "verse_marker_leak",
+          "detail": "etāṁ dṛṣṭim avaṣṭabhya naṣṭātmano'lpa-buddhayas | prabhavanty ugra-karmāṇas kṣayāya jagato ahitāḥ ||16-9||"
+        }
+      ]
+    },
+    "16-16": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "ек"
+        }
+      ]
+    },
+    "16-18": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.35 (len=164, en=473)"
+        }
+      ]
+    },
+    "17-1": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.40 (len=157, en=391)"
+        }
+      ]
+    },
+    "17-23": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.32 (len=139, en=438)"
+        }
+      ]
+    },
+    "18-6": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ]
+    },
+    "18-9": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "基于"
+        }
+      ]
+    },
+    "18-12": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "知识"
+        }
+      ]
+    },
+    "18-26": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.46 (len=156, en=337)"
+        }
+      ]
+    },
+    "18-39": {
+      "genzTake": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "yourself"
+        }
+      ]
+    },
+    "18-40": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=4.22 (len=443, en=105)"
+        }
+      ]
+    },
+    "18-65": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "truly"
+        }
+      ]
+    }
+  },
+  "uniqueLatinTokenCount": 0,
+  "topLatinTokens": []
+}

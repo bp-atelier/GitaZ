@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "split-data": "node scripts/split-data.mjs",
-    "validate-lang": "node scripts/validate-lang.mjs"
+    "validate-lang": "node scripts/validate-lang.mjs",
+    "audit-translations": "node scripts/audit-translations.mjs"
   },
   "dependencies": {
     "framer-motion": "^15.0.3",

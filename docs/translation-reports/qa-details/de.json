@@ -1,0 +1,1073 @@
+{
+  "lang": "de",
+  "versesCritical": 20,
+  "versesScript": 1,
+  "versesLatin": 0,
+  "versesReview": 40,
+  "versesDuplicate": 0,
+  "insightsCritical": 0,
+  "insightsScript": 29,
+  "insightsLatin": 0,
+  "insightsReview": 16,
+  "byChapter": {
+    "1": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 1
+    },
+    "2": {
+      "critical": 10,
+      "script": 2,
+      "latin": 0,
+      "review": 12
+    },
+    "3": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 0
+    },
+    "4": {
+      "critical": 0,
+      "script": 2,
+      "latin": 0,
+      "review": 3
+    },
+    "5": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 3
+    },
+    "6": {
+      "critical": 0,
+      "script": 4,
+      "latin": 0,
+      "review": 4
+    },
+    "7": {
+      "critical": 0,
+      "script": 2,
+      "latin": 0,
+      "review": 2
+    },
+    "8": {
+      "critical": 0,
+      "script": 2,
+      "latin": 0,
+      "review": 1
+    },
+    "9": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 3
+    },
+    "10": {
+      "critical": 10,
+      "script": 4,
+      "latin": 0,
+      "review": 13
+    },
+    "11": {
+      "critical": 0,
+      "script": 3,
+      "latin": 0,
+      "review": 2
+    },
+    "12": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 2
+    },
+    "13": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 1
+    },
+    "14": {
+      "critical": 0,
+      "script": 5,
+      "latin": 0,
+      "review": 1
+    },
+    "15": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 0
+    },
+    "16": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 1
+    },
+    "17": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 3
+    },
+    "18": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 3
+    }
+  },
+  "criticalIds": [
+    "2-4",
+    "2-5",
+    "2-6",
+    "2-7",
+    "2-8",
+    "2-9",
+    "2-10",
+    "2-11",
+    "2-12",
+    "2-13",
+    "10-19",
+    "10-20",
+    "10-21",
+    "10-22",
+    "10-23",
+    "10-24",
+    "10-25",
+    "10-26",
+    "10-27",
+    "10-28"
+  ],
+  "scriptIds": [
+    "2-49",
+    "2-65",
+    "4-17",
+    "4-19",
+    "5-1",
+    "6-28",
+    "6-29",
+    "6-30",
+    "6-31",
+    "7-12",
+    "7-16",
+    "8-19",
+    "8-22",
+    "9-34",
+    "10-6",
+    "10-21",
+    "10-25",
+    "10-36",
+    "11-3",
+    "11-5",
+    "11-10",
+    "13-30",
+    "14-9",
+    "14-13",
+    "14-16",
+    "14-24",
+    "14-25",
+    "16-9",
+    "17-26",
+    "18-9"
+  ],
+  "latinIds": [],
+  "duplicateGroups": [],
+  "entries": {
+    "1-23": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "those"
+        }
+      ]
+    },
+    "2-4": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.10 (len=15, en=143)"
+        }
+      ]
+    },
+    "2-5": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.07 (len=15, en=214)"
+        }
+      ]
+    },
+    "2-6": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.07 (len=15, en=219)"
+        }
+      ]
+    },
+    "2-7": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.07 (len=15, en=206)"
+        }
+      ]
+    },
+    "2-8": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.08 (len=15, en=196)"
+        }
+      ]
+    },
+    "2-9": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.09 (len=15, en=163)"
+        }
+      ]
+    },
+    "2-10": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.12 (len=15, en=121)"
+        }
+      ]
+    },
+    "2-11": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.08 (len=15, en=181)"
+        }
+      ]
+    },
+    "2-12": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.09 (len=15, en=168)"
+        }
+      ]
+    },
+    "2-13": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.08 (len=15, en=185)"
+        }
+      ]
+    },
+    "2-47": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "however"
+        }
+      ]
+    },
+    "2-49": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "而非"
+        }
+      ]
+    },
+    "2-65": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "即"
+        }
+      ]
+    },
+    "2-70": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "however"
+        }
+      ]
+    },
+    "4-11": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "through"
+        }
+      ]
+    },
+    "4-17": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "第一眼"
+        }
+      ]
+    },
+    "4-19": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "truly"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "融入"
+        }
+      ]
+    },
+    "4-24": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.48 (len=178, en=370)"
+        }
+      ]
+    },
+    "5-1": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "仍存在"
+        }
+      ]
+    },
+    "5-3": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=1.97 (len=177, en=90)"
+        }
+      ]
+    },
+    "5-7": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.35 (len=193, en=555)"
+        }
+      ]
+    },
+    "5-16": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "those"
+        }
+      ]
+    },
+    "6-4": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.42 (len=158, en=375)"
+        }
+      ]
+    },
+    "6-8": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "wisdom, merely, knowledge, without"
+        }
+      ]
+    },
+    "6-28": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "意味着知晓个体灵魂, 与至高者之间本然的关系, 每个生命都是至上存在的一部分, 其本分在于服务, 瑜伽士通过持续不断的修炼, 逐渐摆脱一切污染, 以自然, 柔和的方式达到与, 的接触, 即所谓的, 这种超越性的联结并非强行求得, 而是内心纯净后水到渠成的结果"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "当你持续保持内在的清明与觉知, 与神圣的连接就不再是刻意的努力, 而会化为一种, 的宁静与自然"
+        },
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "effortless"
+        }
+      ]
+    },
+    "6-29": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "一位通过, 将自我锚定于, 之中的修行者, 以平等之眼看待一切众生, 他不再以肉体, 物种或社会地位来区分生命, 作为, 超灵, 居于一切众生的心中, 无论是受人尊敬的哲人还是被视为低微的生物, 至上主在每个人内心中的临在都是超越物质污染的, 真正的瑜伽士所见的并非外在形相的差异"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "当冥想深深扎根于你内在时, 你会在每个人身上看到同一根神圣的丝线, 然后你意识到自己与每一个生命, 每一个瞬间都紧密相连"
+        }
+      ]
+    },
+    "6-30": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "在此亲口宣告, 凡是在万物中看见我, 在一切中看见我的人, 他永远不会从我的视野中消失, 也永远不会迷失, 这样的修行者虽然表面上看到物质自然的种种显现, 但在每一刻都觉知到这一切皆是, 能量的展现, 没有任何存在能脱离, 而独立存在, 这种, 觉识的发展是对"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "如果你学会在一切事物中看见神圣, 在神圣中看见一切, 那种连接永远不会断裂, 你永远不是真正孤独的"
+        }
+      ]
+    },
+    "6-31": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽士在内在修炼中对超灵保持冥想, 了知, 以, 的形式居于每个众生的心中, 而无数超灵之间并无差异, 觉识的修行者与冥想超灵的完美瑜伽士之间也没有区别, 两者都以超越性的, 与至上者相连, 此处的核心要义在于, 一个真正觉悟的人无需遁入, 的某个隐秘洞穴过隐居生活, 他在日常生活的全部事务中"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "从合一的意识中生活意味着把神圣带入你每一天的每个章节, 无论工作, 疾病还是平凡日常, 你都可以在其中保持与至高者的连接"
+        }
+      ]
+    },
+    "6-42": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.33 (len=127, en=382)"
+        }
+      ]
+    },
+    "7-2": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.32 (len=155, en=487)"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "truly"
+        }
+      ]
+    },
+    "7-12": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "虽然"
+        }
+      ]
+    },
+    "7-16": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "不同"
+        }
+      ]
+    },
+    "7-29": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.35 (len=159, en=451)"
+        }
+      ]
+    },
+    "8-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.36 (len=144, en=397)"
+        }
+      ]
+    },
+    "8-19": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "对比"
+        }
+      ]
+    },
+    "8-22": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "虽是"
+        }
+      ]
+    },
+    "9-14": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "whose"
+        }
+      ]
+    },
+    "9-22": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "Those"
+        }
+      ]
+    },
+    "9-32": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.39 (len=189, en=488)"
+        }
+      ]
+    },
+    "9-34": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "精华"
+        }
+      ]
+    },
+    "10-6": {
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "那些"
+        }
+      ]
+    },
+    "10-19": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.08 (len=15, en=183)"
+        }
+      ]
+    },
+    "10-20": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.11 (len=15, en=134)"
+        }
+      ]
+    },
+    "10-21": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.04 (len=15, en=346)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "控制"
+        }
+      ]
+    },
+    "10-22": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.12 (len=15, en=130)"
+        }
+      ]
+    },
+    "10-23": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.03 (len=15, en=548)"
+        }
+      ]
+    },
+    "10-24": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.09 (len=15, en=165)"
+        }
+      ]
+    },
+    "10-25": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.04 (len=15, en=418)"
+        }
+      ],
+      "genzTake": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "单一"
+        }
+      ]
+    },
+    "10-26": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.07 (len=15, en=220)"
+        }
+      ]
+    },
+    "10-27": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.07 (len=15, en=211)"
+        }
+      ]
+    },
+    "10-28": {
+      "verse": [
+        {
+          "severity": "critical",
+          "code": "object_object",
+          "detail": "[object Object]"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.12 (len=15, en=125)"
+        }
+      ]
+    },
+    "10-31": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "Righteousness"
+        },
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=3.82 (len=489, en=128)"
+        }
+      ]
+    },
+    "10-34": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.47 (len=195, en=418)"
+        }
+      ]
+    },
+    "10-36": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "列表"
+        }
+      ]
+    },
+    "10-42": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "Should"
+        }
+      ]
+    },
+    "11-3": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "的同时"
+        }
+      ]
+    },
+    "11-5": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "虽"
+        }
+      ]
+    },
+    "11-10": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "超越"
+        }
+      ]
+    },
+    "11-16": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=4.15 (len=432, en=104)"
+        }
+      ]
+    },
+    "11-21": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=3.44 (len=529, en=154)"
+        }
+      ]
+    },
+    "12-17": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "Neither"
+        }
+      ]
+    },
+    "12-20": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.40 (len=173, en=432)"
+        }
+      ]
+    },
+    "13-14": {
+      "genzTake": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "truly"
+        }
+      ]
+    },
+    "13-30": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "过去"
+        }
+      ]
+    },
+    "14-9": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "成果"
+        }
+      ]
+    },
+    "14-13": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "任何"
+        },
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "Although"
+        }
+      ]
+    },
+    "14-16": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "果"
+        }
+      ]
+    },
+    "14-24": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "同等"
+        }
+      ]
+    },
+    "14-25": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "对待"
+        }
+      ]
+    },
+    "16-9": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "他人"
+        }
+      ]
+    },
+    "16-18": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.30 (len=142, en=473)"
+        }
+      ]
+    },
+    "17-1": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.48 (len=189, en=391)"
+        }
+      ]
+    },
+    "17-23": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.37 (len=161, en=438)"
+        }
+      ]
+    },
+    "17-24": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "those"
+        }
+      ]
+    },
+    "17-26": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "叫做"
+        }
+      ]
+    },
+    "18-9": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "绑定"
+        }
+      ]
+    },
+    "18-26": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.48 (len=162, en=337)"
+        }
+      ]
+    },
+    "18-40": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=4.72 (len=496, en=105)"
+        }
+      ]
+    },
+    "18-42": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.49 (len=155, en=316)"
+        }
+      ]
+    }
+  },
+  "uniqueLatinTokenCount": 0,
+  "topLatinTokens": []
+}

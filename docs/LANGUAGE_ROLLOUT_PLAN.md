@@ -1,5 +1,9 @@
 # GitaZ — Multi-Language Rollout Plan & Agent Playbook
 
+> [!IMPORTANT]
+> **All 20 new languages have been generated locally, and a strict 2026-12-26 audit found critical errors, cross-script leaks, Latin/IAST leaks, raw shloka leaks, and factual reversals across ALL 20 languages.**
+> **Use [TRANSLATION_QA_MASTER_PLAN.md](./TRANSLATION_QA_MASTER_PLAN.md) as the active source of truth** to audit, fix, verify, and track every language chapter-by-chapter before starting Phase 5 or deploying to GitHub Pages (`https://bp-atelier.github.io/GitaZ/`).
+
 This document defines the repeatable, accuracy-first workflow to implement the remaining **21 LTR languages** before moving to **Phase 5 (PWA & Offline)**.
 
 - **Already live (3):** English (`en`), Sanskrit (`sa`), Hindi (`hi`)
@@ -159,23 +163,23 @@ Follow docs/LANGUAGE_ROLLOUT_PLAN.md to implement [LANGUAGE NAME] ([code]).
 | Core | `sa` | Sanskrit | Done | Done | Done | — | Done | Done |
 | 1 | `hi` | Hindi | Done | Done | Done | — | — | Done |
 | 1 | `mr` | Marathi | Done | Done | Done | Done | Done | Done |
-| 1 | `bn` | Bengali | Pending | Pending | Pending | Pending | Pending | Pending |
-| 1 | `gu` | Gujarati | Pending | Pending | Pending | Pending | Pending | Pending |
-| 1 | `pa` | Punjabi | Pending | Pending | Pending | Pending | Pending | Pending |
-| 1 | `ta` | Tamil | Pending | Pending | Pending | Pending | Pending | Pending |
-| 1 | `te` | Telugu | Pending | Pending | Pending | Pending | Pending | Pending |
-| 1 | `kn` | Kannada | Pending | Pending | Pending | Pending | Pending | Pending |
-| 1 | `or` | Odia | Pending | Pending | Pending | Pending | Pending | Pending |
-| 1 | `ml` | Malayalam | Pending | Pending | Pending | Pending | Pending | Pending |
-| 2 | `es` | Spanish | Pending | Pending | Pending | Pending | Pending | Pending |
-| 2 | `fr` | French | Pending | Pending | Pending | Pending | Pending | Pending |
-| 2 | `de` | German | Pending | Pending | Pending | Pending | Pending | Pending |
-| 2 | `pt-BR` | Brazilian Portuguese | Pending | Pending | Pending | Pending | Pending | Pending |
-| 2 | `ja` | Japanese | Pending | Pending | Pending | Pending | Pending | Pending |
-| 2 | `zh-CN` | Simplified Chinese | Pending | Pending | Pending | Pending | Pending | Pending |
-| 3 | `ko` | Korean | Pending | Pending | Pending | Pending | Pending | Pending |
-| 3 | `ru` | Russian | Pending | Pending | Pending | Pending | Pending | Pending |
-| 3 | `it` | Italian | Pending | Pending | Pending | Pending | Pending | Pending |
-| 3 | `nl` | Dutch | Pending | Pending | Pending | Pending | Pending | Pending |
-| 3 | `pl` | Polish | Pending | Pending | Pending | Pending | Pending | Pending |
-| 3 | `tr` | Turkish | Pending | Pending | Pending | Pending | Pending | Pending |
+| 1 | `bn` | Bengali | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 1 | `gu` | Gujarati | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 1 | `pa` | Punjabi | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 1 | `ta` | Tamil | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 1 | `te` | Telugu | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 1 | `kn` | Kannada | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 1 | `or` | Odia | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 1 | `ml` | Malayalam | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 2 | `es` | Spanish | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 2 | `fr` | French | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 2 | `de` | German | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 2 | `pt-BR` | Brazilian Portuguese | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 2 | `ja` | Japanese | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 2 | `zh-CN` | Simplified Chinese | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 3 | `ko` | Korean | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 3 | `ru` | Russian | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 3 | `it` | Italian | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 3 | `nl` | Dutch | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 3 | `pl` | Polish | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |
+| 3 | `tr` | Turkish | Drafted | Drafted (Needs QA) | Drafted (Needs QA) | Pending | FAIL (Gate 1) | Pending |

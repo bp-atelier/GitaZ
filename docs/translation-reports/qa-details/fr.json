@@ -1,0 +1,887 @@
+{
+  "lang": "fr",
+  "versesCritical": 0,
+  "versesScript": 3,
+  "versesLatin": 0,
+  "versesReview": 33,
+  "versesDuplicate": 0,
+  "insightsCritical": 0,
+  "insightsScript": 3,
+  "insightsLatin": 0,
+  "insightsReview": 47,
+  "byChapter": {
+    "1": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 2
+    },
+    "2": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 7
+    },
+    "3": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 5
+    },
+    "4": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 6
+    },
+    "5": {
+      "critical": 0,
+      "script": 2,
+      "latin": 0,
+      "review": 5
+    },
+    "6": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 3
+    },
+    "7": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 4
+    },
+    "8": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 1
+    },
+    "9": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 1
+    },
+    "10": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 10
+    },
+    "11": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 2
+    },
+    "12": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 1
+    },
+    "13": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 2
+    },
+    "14": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 3
+    },
+    "15": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 0
+    },
+    "16": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 6
+    },
+    "17": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 2
+    },
+    "18": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 9
+    }
+  },
+  "criticalIds": [],
+  "scriptIds": [
+    "2-45",
+    "5-1",
+    "5-7",
+    "11-34",
+    "13-10",
+    "18-49"
+  ],
+  "latinIds": [],
+  "duplicateGroups": [],
+  "entries": {
+    "1-24": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "1-32": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=2.10 (len=162, en=77)"
+        }
+      ]
+    },
+    "2-1": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "2-4": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "however"
+        }
+      ]
+    },
+    "2-19": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "2-30": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "2-41": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "indeed"
+        }
+      ]
+    },
+    "2-42": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "2-45": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "恒定"
+        }
+      ]
+    },
+    "2-69": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "3-22": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.47 (len=127, en=272)"
+        }
+      ]
+    },
+    "3-26": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.48 (len=175, en=364)"
+        }
+      ]
+    },
+    "3-32": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "3-39": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "3-43": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.48 (len=198, en=410)"
+        }
+      ]
+    },
+    "4-4": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "4-8": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "those"
+        }
+      ]
+    },
+    "4-10": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "4-33": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "4-38": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "4-42": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "5-1": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "哪"
+        }
+      ]
+    },
+    "5-3": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=1.98 (len=178, en=90)"
+        }
+      ]
+    },
+    "5-7": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.37 (len=204, en=555)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "服务"
+        }
+      ]
+    },
+    "5-14": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "5-15": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "5-16": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "6-4": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.41 (len=153, en=375)"
+        }
+      ]
+    },
+    "6-28": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "6-42": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.38 (len=146, en=382)"
+        }
+      ]
+    },
+    "7-2": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.27 (len=132, en=487)"
+        }
+      ]
+    },
+    "7-24": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "7-25": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "whose"
+        }
+      ]
+    },
+    "7-29": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.45 (len=203, en=451)"
+        }
+      ]
+    },
+    "8-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.50 (len=198, en=397)"
+        }
+      ]
+    },
+    "9-32": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.33 (len=163, en=488)"
+        }
+      ]
+    },
+    "10-5": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "10-11": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "10-12": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "10-13": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "10-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.42 (len=114, en=271)"
+        }
+      ]
+    },
+    "10-21": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.49 (len=170, en=346)"
+        }
+      ]
+    },
+    "10-23": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.37 (len=201, en=548)"
+        }
+      ]
+    },
+    "10-25": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.49 (len=204, en=418)"
+        }
+      ]
+    },
+    "10-31": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=3.76 (len=481, en=128)"
+        }
+      ]
+    },
+    "10-34": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.45 (len=190, en=418)"
+        }
+      ]
+    },
+    "11-16": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=4.51 (len=469, en=104)"
+        }
+      ]
+    },
+    "11-24": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=3.46 (len=453, en=131)"
+        }
+      ]
+    },
+    "11-34": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "当"
+        }
+      ]
+    },
+    "12-20": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.46 (len=198, en=432)"
+        }
+      ]
+    },
+    "13-10": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "恒定"
+        }
+      ]
+    },
+    "13-12": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "13-24": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "14-8": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "14-16": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "14-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "16-1": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "16-4": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "16-7": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "16-8": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "16-15": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "16-18": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.40 (len=191, en=473)"
+        }
+      ]
+    },
+    "17-19": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "17-23": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.34 (len=149, en=438)"
+        }
+      ]
+    },
+    "18-12": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "18-14": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "however"
+        }
+      ]
+    },
+    "18-17": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "18-26": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.47 (len=158, en=337)"
+        }
+      ]
+    },
+    "18-32": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "18-39": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    },
+    "18-40": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=5.36 (len=563, en=105)"
+        }
+      ]
+    },
+    "18-49": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "奴"
+        }
+      ]
+    },
+    "18-69": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "whose"
+        }
+      ]
+    },
+    "18-72": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "ignorance"
+        }
+      ]
+    }
+  },
+  "uniqueLatinTokenCount": 0,
+  "topLatinTokens": []
+}

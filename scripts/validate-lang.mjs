@@ -27,9 +27,57 @@ const SCRIPT_RANGES = {
   ru: /[\u0400-\u04FF]/,
 };
 
-const args = process.argv.slice(2);
+const NON_LATIN_LANGS = new Set([
+  'bn', 'pa', 'gu', 'ta', 'te', 'kn', 'or', 'ml',
+  'zh-CN', 'ja', 'ko', 'ru',
+]);
+const DANDA_ALLOWED = new Set(['hi', 'sa', 'mr', 'bn', 'or', 'pa']);
+const INDIC_SCRIPTS = {
+  deva: /[\u0900-\u0963\u0966-\u097F]/,
+  bn: /[\u0980-\u09FF]/,
+  pa: /[\u0A00-\u0A7F]/,
+  gu: /[\u0A80-\u0AFF]/,
+  or: /[\u0B00-\u0B7F]/,
+  ta: /[\u0B80-\u0BFF]/,
+  te: /[\u0C00-\u0C7F]/,
+  kn: /[\u0C80-\u0CFF]/,
+  ml: /[\u0D00-\u0D7F]/,
+};
+const ALLOW_LATIN = new Set([
+  'gitaz', 'upi', 'id', 'ok', 'dna', 'rna', 'tv', 'ai', 'wi-fi', 'wifi',
+  'gps', 'ceo', 'dm', 'irl', 'pov', 'fomo', 'vip', 'kpi', 'roi', 'vs', 'etc',
+  'url', 'pdf', 'http', 'https',
+]);
+const LATIN_TOKEN_RE = /[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]+(?:[-'][A-Za-z\u00C0-\u024F\u1E00-\u1EFF]+)*/g;
+const ARTIFACT_RE = /\[object\s+[^\]]*\]|\uFFFD|\?\?\?|\{\{|\}\}|<\||\|>|```|(?<![A-Za-zÀ-ÖØ-öø-ÿĀ-žİı])(?:undefined|NaN)(?![A-Za-zÀ-ÖØ-öø-ÿĀ-žİı])|\|\|\s*\d+\s*[-.:]\s*\d+\s*\|\|/;
+const PREAMBLE_RE = /^(?:Here is|Here's|Sure,|Certainly,|Translation:|Note:|Output:|Explanation:|Modern Take:)/i;
+
+function hasForeignScript(lang, text) {
+  for (const [code, re] of Object.entries(INDIC_SCRIPTS)) {
+    if (code === 'deva' && (lang === 'hi' || lang === 'sa' || lang === 'mr')) continue;
+    if (code === lang) continue;
+    if (re.test(text)) return `foreign_${code}`;
+  }
+  if (!DANDA_ALLOWED.has(lang) && /[\u0964\u0965]/.test(text)) return 'stray_danda';
+  if (lang !== 'zh-CN' && lang !== 'ja' && lang !== 'ko' && /[\u4E00-\u9FFF\u3400-\u4DBF]/.test(text)) return 'foreign_cjk';
+  if (lang !== 'ja' && /[\u3040-\u30FF\u31F0-\u31FF]/.test(text)) return 'foreign_kana';
+  if (lang !== 'ko' && /[\uAC00-\uD7AF\u1100-\u11FF\u3130-\u318F]/.test(text)) return 'foreign_hangul';
+  if (lang !== 'ru' && /[\u0400-\u04FF]/.test(text)) return 'foreign_cyrillic';
+  if (/[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/.test(text)) return 'foreign_arabic';
+  return null;
+}
+
+function findLatinLeak(text) {
+  const hits = text.match(LATIN_TOKEN_RE);
+  if (!hits) return null;
+  return hits.find((t) => !ALLOW_LATIN.has(t.toLowerCase())) || null;
+}
+
+const rawArgs = process.argv.slice(2);
+const strictMode = rawArgs.includes('--strict');
+const args = rawArgs.filter((a) => a !== '--strict');
 if (args.length === 0) {
-  console.error('Usage: node scripts/validate-lang.mjs <lang-code> [lang-code...] | --all');
+  console.error('Usage: node scripts/validate-lang.mjs <lang-code> [lang-code...] | --all [--strict]');
   process.exit(1);
 }
 
@@ -99,6 +147,11 @@ for (const lang of resolveTargetLangs()) {
       const emptyIds = [];
       const sameAsEnglishIds = [];
       const wrongScriptIds = [];
+      const artifactIds = [];
+      const foreignScriptIds = [];
+      const latinLeakIds = [];
+      const seenTexts = new Map();
+      const duplicateIds = [];
       const scriptRegex = SCRIPT_RANGES[lang];
 
       for (const id of expectedIds) {
@@ -107,16 +160,33 @@ for (const lang of resolveTargetLangs()) {
           missingIds.push(id);
           continue;
         }
-        const trimmed = String(val).trim();
+        if (typeof val !== 'string') {
+          artifactIds.push(`${id}(non-string)`);
+          continue;
+        }
+        const trimmed = val.trim();
         if (!trimmed) {
           emptyIds.push(id);
           continue;
+        }
+        if (ARTIFACT_RE.test(trimmed) || PREAMBLE_RE.test(trimmed) || /^null$/i.test(trimmed)) {
+          artifactIds.push(id);
         }
         if (lang !== 'en' && trimmed === String(enVerses[id] || '').trim()) {
           sameAsEnglishIds.push(id);
         }
         if (scriptRegex && !scriptRegex.test(trimmed)) {
           wrongScriptIds.push(id);
+        }
+        const foreign = hasForeignScript(lang, trimmed);
+        if (foreign) foreignScriptIds.push(`${id}(${foreign})`);
+        if (NON_LATIN_LANGS.has(lang) && findLatinLeak(trimmed)) {
+          latinLeakIds.push(id);
+        }
+        if (trimmed.length > 20 && trimmed !== '[object Object]') {
+          const norm = trimmed.replace(/\s+/g, ' ');
+          if (seenTexts.has(norm)) duplicateIds.push(id);
+          else seenTexts.set(norm, id);
         }
       }
 
@@ -125,6 +195,20 @@ for (const lang of resolveTargetLangs()) {
       }
       if (emptyIds.length > 0) {
         errors.push(`Empty ${emptyIds.length} verse entries (e.g. ${emptyIds.slice(0, 5).join(', ')})`);
+      }
+      if (artifactIds.length > 0) {
+        errors.push(`${artifactIds.length} corrupted/artifact verses (e.g. ${artifactIds.slice(0, 5).join(', ')})`);
+      }
+      if (duplicateIds.length > 0) {
+        errors.push(`${duplicateIds.length} duplicate verse texts (e.g. ${duplicateIds.slice(0, 5).join(', ')})`);
+      }
+      if (foreignScriptIds.length > 0) {
+        errors.push(`${foreignScriptIds.length} verses with cross-script leaks (e.g. ${foreignScriptIds.slice(0, 5).join(', ')})`);
+      }
+      if (latinLeakIds.length > 0) {
+        const msg = `${latinLeakIds.length} verses with untranslated Latin/IAST text (e.g. ${latinLeakIds.slice(0, 5).join(', ')})`;
+        if (strictMode) errors.push(msg);
+        else warnings.push(msg);
       }
       if (sameAsEnglishIds.length > 0) {
         warnings.push(`${sameAsEnglishIds.length} verses identical to English (e.g. ${sameAsEnglishIds.slice(0, 5).join(', ')})`);
@@ -181,6 +265,9 @@ for (const lang of resolveTargetLangs()) {
         const emptyGenz = [];
         const scriptRegex = SCRIPT_RANGES[lang];
         const wrongScriptIns = [];
+        const artifactIns = [];
+        const foreignScriptIns = [];
+        const latinLeakIns = [];
         for (const id of expectedIds) {
           const entry = ins[id];
           if (!entry) {
@@ -192,14 +279,22 @@ for (const lang of resolveTargetLangs()) {
           ).trim();
           if (!explanation) {
             emptyIns.push(id);
-          } else if (scriptRegex && !scriptRegex.test(explanation)) {
-            wrongScriptIns.push(id);
+          } else {
+            if (scriptRegex && !scriptRegex.test(explanation)) wrongScriptIns.push(id);
+            if (ARTIFACT_RE.test(explanation) || PREAMBLE_RE.test(explanation)) artifactIns.push(`${id}.exp`);
+            const foreign = hasForeignScript(lang, explanation);
+            if (foreign) foreignScriptIns.push(`${id}.exp(${foreign})`);
+            if (NON_LATIN_LANGS.has(lang) && findLatinLeak(explanation)) latinLeakIns.push(`${id}.exp`);
           }
           const genzTake = String(entry.genzTake || '').trim();
           if (!genzTake) {
             emptyGenz.push(id);
-          } else if (scriptRegex && !scriptRegex.test(genzTake)) {
-            wrongScriptIns.push(id);
+          } else {
+            if (scriptRegex && !scriptRegex.test(genzTake)) wrongScriptIns.push(id);
+            if (ARTIFACT_RE.test(genzTake) || PREAMBLE_RE.test(genzTake)) artifactIns.push(`${id}.take`);
+            const foreign = hasForeignScript(lang, genzTake);
+            if (foreign) foreignScriptIns.push(`${id}.take(${foreign})`);
+            if (NON_LATIN_LANGS.has(lang) && findLatinLeak(genzTake)) latinLeakIns.push(`${id}.take`);
           }
         }
         if (missingIns.length > 0) {
@@ -210,6 +305,17 @@ for (const lang of resolveTargetLangs()) {
         }
         if (emptyGenz.length > 0) {
           errors.push(`insights-${lang}.json has ${emptyGenz.length} empty genzTake entries (e.g. ${emptyGenz.slice(0, 5).join(', ')})`);
+        }
+        if (artifactIns.length > 0) {
+          errors.push(`insights-${lang}.json has ${artifactIns.length} corrupted/artifact entries (e.g. ${artifactIns.slice(0, 5).join(', ')})`);
+        }
+        if (foreignScriptIns.length > 0) {
+          errors.push(`insights-${lang}.json has ${foreignScriptIns.length} cross-script leaks (e.g. ${foreignScriptIns.slice(0, 5).join(', ')})`);
+        }
+        if (latinLeakIns.length > 0) {
+          const msg = `insights-${lang}.json has ${latinLeakIns.length} untranslated Latin/IAST entries (e.g. ${latinLeakIns.slice(0, 5).join(', ')})`;
+          if (strictMode) errors.push(msg);
+          else warnings.push(msg);
         }
         if (wrongScriptIns.length > 0) {
           warnings.push(`insights-${lang}.json has ${wrongScriptIns.length} entries missing expected script chars (e.g. ${wrongScriptIns.slice(0, 5).join(', ')})`);

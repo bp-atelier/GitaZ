@@ -1,0 +1,618 @@
+{
+  "lang": "pt-BR",
+  "versesCritical": 0,
+  "versesScript": 5,
+  "versesLatin": 0,
+  "versesReview": 25,
+  "versesDuplicate": 0,
+  "insightsCritical": 0,
+  "insightsScript": 11,
+  "insightsLatin": 0,
+  "insightsReview": 12,
+  "byChapter": {
+    "1": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 1
+    },
+    "2": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 2
+    },
+    "3": {
+      "critical": 0,
+      "script": 2,
+      "latin": 0,
+      "review": 3
+    },
+    "4": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 1
+    },
+    "5": {
+      "critical": 0,
+      "script": 2,
+      "latin": 0,
+      "review": 4
+    },
+    "6": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 4
+    },
+    "7": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 2
+    },
+    "8": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 1
+    },
+    "9": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 2
+    },
+    "10": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 5
+    },
+    "11": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 1
+    },
+    "12": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 1
+    },
+    "13": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 0
+    },
+    "14": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 2
+    },
+    "15": {
+      "critical": 0,
+      "script": 1,
+      "latin": 0,
+      "review": 0
+    },
+    "16": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 1
+    },
+    "17": {
+      "critical": 0,
+      "script": 0,
+      "latin": 0,
+      "review": 2
+    },
+    "18": {
+      "critical": 0,
+      "script": 5,
+      "latin": 0,
+      "review": 4
+    }
+  },
+  "criticalIds": [],
+  "scriptIds": [
+    "1-29",
+    "2-64",
+    "3-6",
+    "3-22",
+    "5-17",
+    "5-25",
+    "9-22",
+    "11-5",
+    "14-3",
+    "15-4",
+    "18-14",
+    "18-23",
+    "18-45",
+    "18-46",
+    "18-48"
+  ],
+  "latinIds": [],
+  "duplicateGroups": [],
+  "entries": {
+    "1-29": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "给我的"
+        }
+      ]
+    },
+    "1-32": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=2.05 (len=158, en=77)"
+        }
+      ]
+    },
+    "2-25": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "therefore"
+        }
+      ]
+    },
+    "2-43": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=1.96 (len=200, en=102)"
+        }
+      ]
+    },
+    "2-64": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "а"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cyrillic",
+          "detail": "а"
+        }
+      ]
+    },
+    "3-6": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "伪"
+        }
+      ]
+    },
+    "3-22": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "多种"
+        }
+      ]
+    },
+    "3-26": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "truly"
+        }
+      ]
+    },
+    "3-29": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "those"
+        }
+      ]
+    },
+    "3-43": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.45 (len=186, en=410)"
+        }
+      ]
+    },
+    "4-24": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.47 (len=175, en=370)"
+        }
+      ]
+    },
+    "5-3": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=2.08 (len=187, en=90)"
+        }
+      ]
+    },
+    "5-6": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "truly"
+        }
+      ]
+    },
+    "5-7": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.29 (len=160, en=555)"
+        }
+      ]
+    },
+    "5-8": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "anything"
+        }
+      ]
+    },
+    "5-17": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "消除"
+        }
+      ]
+    },
+    "5-25": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "消除"
+        }
+      ]
+    },
+    "6-4": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.41 (len=153, en=375)"
+        }
+      ]
+    },
+    "6-19": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=3.01 (len=508, en=169)"
+        }
+      ]
+    },
+    "6-41": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "righteous"
+        }
+      ]
+    },
+    "6-42": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.24 (len=93, en=382)"
+        }
+      ]
+    },
+    "7-2": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.30 (len=146, en=487)"
+        }
+      ]
+    },
+    "7-29": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.35 (len=159, en=451)"
+        }
+      ]
+    },
+    "8-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.43 (len=172, en=397)"
+        }
+      ]
+    },
+    "9-22": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        }
+      ]
+    },
+    "9-32": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.36 (len=175, en=488)"
+        }
+      ]
+    },
+    "9-33": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "Those"
+        }
+      ]
+    },
+    "10-17": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.45 (len=121, en=271)"
+        }
+      ]
+    },
+    "10-21": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.40 (len=139, en=346)"
+        }
+      ]
+    },
+    "10-23": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.28 (len=152, en=548)"
+        }
+      ]
+    },
+    "10-25": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.40 (len=166, en=418)"
+        }
+      ]
+    },
+    "10-34": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.43 (len=179, en=418)"
+        }
+      ]
+    },
+    "11-5": {
+      "verse": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "多种"
+        }
+      ]
+    },
+    "11-16": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=3.99 (len=415, en=104)"
+        }
+      ]
+    },
+    "12-20": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.44 (len=190, en=432)"
+        }
+      ]
+    },
+    "14-1": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=1.90 (len=342, en=180)"
+        }
+      ]
+    },
+    "14-3": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_long",
+          "detail": "ratio=1.97 (len=260, en=132)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "有接受"
+        }
+      ]
+    },
+    "15-4": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "回归"
+        }
+      ]
+    },
+    "16-18": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.33 (len=156, en=473)"
+        }
+      ]
+    },
+    "17-1": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.39 (len=154, en=391)"
+        }
+      ]
+    },
+    "17-23": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "Those"
+        },
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.37 (len=164, en=438)"
+        }
+      ],
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "Those"
+        }
+      ]
+    },
+    "18-14": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "知知"
+        }
+      ]
+    },
+    "18-23": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "执行"
+        }
+      ]
+    },
+    "18-26": {
+      "verse": [
+        {
+          "severity": "review",
+          "code": "length_too_short",
+          "detail": "ratio=0.42 (len=142, en=337)"
+        }
+      ]
+    },
+    "18-40": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "exp_ratio_high",
+          "detail": "ratio=5.15 (len=541, en=105)"
+        }
+      ]
+    },
+    "18-42": {
+      "explanation": [
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "Those"
+        }
+      ]
+    },
+    "18-45": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "瑜伽"
+        },
+        {
+          "severity": "review",
+          "code": "en_word_leak",
+          "detail": "Those"
+        }
+      ]
+    },
+    "18-46": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "执行"
+        }
+      ]
+    },
+    "18-48": {
+      "explanation": [
+        {
+          "severity": "script",
+          "code": "foreign_cjk",
+          "detail": "执行"
+        }
+      ]
+    }
+  },
+  "uniqueLatinTokenCount": 0,
+  "topLatinTokens": []
+}
