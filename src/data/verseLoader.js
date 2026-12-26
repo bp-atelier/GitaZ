@@ -59,7 +59,7 @@ export function loadVerseLanguage(lang) {
     return versePromises.get(safeLang);
   }
 
-  const promise = fetch(`/data/verses-${safeLang}.json`)
+  const promise = fetch(`${import.meta.env.BASE_URL}data/verses-${safeLang}.json`)
     .then((res) => {
       if (!res.ok) throw new Error(`Failed to load verses-${safeLang}.json (${res.status})`);
       return res.json();
@@ -88,7 +88,7 @@ export function loadInsightLanguage(lang) {
     return insightPromises.get(safeLang);
   }
 
-  const promise = fetch(`/data/insights-${safeLang}.json`)
+  const promise = fetch(`${import.meta.env.BASE_URL}data/insights-${safeLang}.json`)
     .then((res) => {
       if (!res.ok) throw new Error(`Failed to load insights-${safeLang}.json (${res.status})`);
       return res.json();

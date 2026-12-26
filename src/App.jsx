@@ -428,7 +428,7 @@ export default function App() {
     <MotionConfig reducedMotion="user">
       <div className="app-shell" style={moodStyle}>
         <img
-          src="/ambient-backdrop.jpg"
+          src={`${import.meta.env.BASE_URL}ambient-backdrop.jpg`}
           alt=""
           className="ambient-image"
           aria-hidden="true"

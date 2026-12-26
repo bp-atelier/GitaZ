@@ -2,8 +2,8 @@
   "name": "GitaZ — Calm Wisdom, One Verse at a Time",
   "short_name": "GitaZ",
   "description": "A minimal, modern story-style Bhagavad Gita reader in 26 languages.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/GitaZ/",
+  "scope": "/GitaZ/",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#0b0d14",
@@ -11,19 +11,19 @@
   "categories": ["books", "lifestyle", "education"],
   "icons": [
     {
-      "src": "/icons/icon-192.png",
+      "src": "/GitaZ/icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-512.png",
+      "src": "/GitaZ/icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-maskable-512.png",
+      "src": "/GitaZ/icons/icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

@@ -102,7 +102,7 @@ export function InstallPrompt() {
           transition={{ type: 'spring', stiffness: 400, damping: 30 }}
         >
           <img
-            src="/icons/icon-192.png"
+            src={`${import.meta.env.BASE_URL}icons/icon-192.png`}
             alt=""
             className="install-banner-icon"
             width="36"
