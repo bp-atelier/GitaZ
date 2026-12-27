@@ -1,0 +1,50 @@
+{
+  "slug": "gitaz",
+  "name": {
+    "en": "GitaZ",
+    "hi": "गीताZ"
+  },
+  "version": "v1.0.0",
+  "releaseDate": "2026-12-27",
+  "lastUpdated": "2026-12-27",
+  "fileSize": "1< MB",
+  "badge": {
+    "en": "New",
+    "hi": "New"
+  },
+  "launchUrl": "http://bp-atelier.github.io/GitaZ",
+  "githubUrl": "https://github.com/bp-atelier/GitaZ",
+  "tags": [
+    "Offline-First",
+    "Religious",
+    "Book"
+  ],
+  "shortDesc": {
+    "en": "Srimad Bhagawad Gita",
+    "hi": "श्रीमद भगवद गीता"
+  },
+  "longDesc": {
+    "en": [],
+    "hi": []
+  },
+  "images": [],
+  "releaseNotes": [
+    {
+      "version": "v1.0.0",
+      "date": "2026-12-27",
+      "notes": {
+        "en": "Added new languages",
+        "hi": "नए भाषाओ को जोड़ा "
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "text": {
+        "en": "Good app.",
+        "hi": "Good app."
+      },
+      "author": "BP"
+    }
+  ]
+}
