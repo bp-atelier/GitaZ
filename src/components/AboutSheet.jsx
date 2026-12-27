@@ -22,11 +22,11 @@ import { Sheet } from './Sheet';
 const ABOUT_CONFIG = {
   websiteUrl: 'https://bp-atelier.github.io',
   githubUrl: 'https://github.com/bp-atelier/GitaZ',
-  buyMeACoffeeUrl: 'https://buymeacoffee.com/yourname',
+  buyMeACoffeeUrl: 'https://buymeacoffee.com/beeshoepew',
   backdropImage: `${import.meta.env.BASE_URL}arjuna-krishna-bg.jpg`,
   upiQrImage: `${import.meta.env.BASE_URL}upi-qr.png`,
-  payeeName: 'Your Name',
-  upiId: 'yourname@upi',
+  payeeName: 'Bishal Poonia',
+  upiId: '7742059898@PTYES',
   paymentNote: 'Tip for GitaZ',
   supportedApps: 'GPay · PhonePe · Paytm · BHIM',
 };
