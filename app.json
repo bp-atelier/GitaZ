@@ -17,11 +17,12 @@
     "en": "Srimad Bhagawad Gita",
     "hi": "श्रीमद भगवद गीता"
   },
+  "thumbnail": "https://raw.githubusercontent.com/bp-atelier/GitaZ/main/storefront/cover.png",
   "longDesc": {
     "en": [
       "Radhe Radhe, Jai Shri Krishna.",
       "Special thanks to",
-      "![Credits](https://github.com/bp-atelier/GitaZ/blob/main/storefront/credits.png)"
+      "![Credits](https://github.com/bp-atelier/GitaZ/main/storefront/credits.png)"
     ],
     "hi": [
       "राधे राधे, जय श्री कृष्णा"
