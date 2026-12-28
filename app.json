@@ -4,16 +4,10 @@
     "en": "GitaZ",
     "hi": "गीताZ"
   },
-  "version": "v1.0.0",
-  "releaseDate": "2026-12-27",
-  "lastUpdated": "2026-12-27",
-  "fileSize": "1< MB",
   "badge": {
     "en": "New",
     "hi": "New"
   },
-  "launchUrl": "http://bp-atelier.github.io/GitaZ",
-  "githubUrl": "https://github.com/bp-atelier/GitaZ",
   "tags": [
     "Offline-First",
     "Religious",
@@ -24,11 +18,27 @@
     "hi": "श्रीमद भगवद गीता"
   },
   "longDesc": {
-    "en": [],
-    "hi": []
+    "en": [
+      "Radhe Radhe, Jai Shri Krishna."
+    ],
+    "hi": [
+      "राधे राधे, जय श्री कृष्णा"
+    ]
   },
-  "images": [],
+  "images": [
+    "https://raw.githubusercontent.com/bp-atelier/GitaZ/main/storefront/01-preview.png",
+    "https://raw.githubusercontent.com/bp-atelier/GitaZ/main/storefront/02.-chapters.png",
+    "https://raw.githubusercontent.com/bp-atelier/GitaZ/main/storefront/03-languages.png"
+  ],
   "releaseNotes": [
+    {
+      "version": "v1.0.1",
+      "date": "2026-12-28",
+      "notes": {
+        "en": "Storefront changes",
+        "hi": "स्टोरफ्रंट वाले बदलाव। "
+      }
+    },
     {
       "version": "v1.0.0",
       "date": "2026-12-27",
@@ -41,10 +51,17 @@
   "reviews": [
     {
       "text": {
-        "en": "Good app.",
-        "hi": "Good app."
+        "en": "Story ke liye acche hein",
+        "hi": "Story ke liye acche hein"
       },
       "author": "BP"
+    },
+    {
+      "text": {
+        "en": "Nice Themes",
+        "hi": "Nice Themes"
+      },
+      "author": "Also BP"
     }
   ]
 }
