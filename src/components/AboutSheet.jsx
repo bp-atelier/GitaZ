@@ -8,7 +8,6 @@ import {
   ExternalLink,
   Heart,
   QrCode,
-  Smartphone,
   X,
 } from 'lucide-react';
 import { CHAPTERS, VERSES } from '../data/verses';
@@ -51,12 +50,6 @@ export function AboutSheet({ language = 'en', savedCount = 0, onToast, onClose }
   const [copied, setCopied] = useState(false);
   const [qrFailed, setQrFailed] = useState(false);
   const strings = getStrings(language);
-
-  const upiDeepLink = `upi://pay?pa=${encodeURIComponent(
-    ABOUT_CONFIG.upiId
-  )}&pn=${encodeURIComponent(ABOUT_CONFIG.payeeName)}&tn=${encodeURIComponent(
-    ABOUT_CONFIG.paymentNote
-  )}&cu=INR`;
 
   async function handleCopyUpi() {
     try {
@@ -336,21 +329,20 @@ export function AboutSheet({ language = 'en', savedCount = 0, onToast, onClose }
                 </div>
               </div>
 
-              <div className="about-actions donate-actions">
-                <motion.a
-                  href={upiDeepLink}
-                  className="about-action-btn about-btn-primary"
-                  whileTap={{ scale: 0.96 }}
-                >
-                  <Smartphone size={15} strokeWidth={1.9} />
-                  <span>{strings.tip.openUpiApp}</span>
-                </motion.a>
+              <p
+                className="about-source-note donate-thanks-note"
+                style={{ marginTop: 10, marginBottom: 10, lineHeight: 1.45 }}
+              >
+                {strings.tip.paymentHint ||
+                  'In India? Scan with any UPI app, or copy the UPI ID and paste it in Paytm / PhonePe / GPay / BHIM. Outside India or paying by card/PayPal? Use Buy Me a Coffee.'}
+              </p>
 
+              <div className="about-actions donate-actions" style={{ gridTemplateColumns: '1fr' }}>
                 <motion.a
                   href={ABOUT_CONFIG.buyMeACoffeeUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="about-action-btn about-btn-secondary"
+                  className="about-action-btn about-btn-primary"
                   whileTap={{ scale: 0.96 }}
                 >
                   <Coffee size={15} strokeWidth={1.9} />
