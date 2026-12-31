@@ -1,0 +1,10 @@
+Generate a bold, scroll-stopping 16:9 landscape cover illustration for the GitaZ app (a calm, minimal, modern story-style Bhagavad Gita reader).
+
+Art direction & exact visual brief:
+- Centerpiece motif inspired by GitaZ's app icon: a refined minimal golden chariot wheel and subtle concentric sacred ring rising inside a luminous warm amber dusk halo, with stylized serene ivory and burnished gold silhouettes of Krishna (with a delicate peacock feather crown and calm raised teaching gesture) and Arjuna (seated in quiet reflection with the Gandiva bow beside him).
+- Background: deep dusk obsidian indigo (#0b0d14) blended with soft atmospheric warm amber (#e5a95a), terracotta ember (#b46822), and gentle misty horizon glow.
+- Editorial minimalist luxury feel — serene, spacious, high-contrast, with delicate thin geometric gold hairlines, floating warm dust motes, and subtle dark parchment texture.
+- Thumbnail-first composition: bold centered emblem with generous breathing room so it stays instantly legible even shrunk down to a small storefront card.
+- Strictly NO text, NO letters, NO words, NO logos, NO badges, NO watermarks, NO UI frames.
+
+Aspect ratio: 16:9 landscape (e.g. 1600x900 or 1280x720).

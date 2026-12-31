@@ -4,67 +4,56 @@
     "en": "GitaZ",
     "hi": "गीताZ"
   },
+  "version": "v1.0.2",
   "badge": {
-    "en": "New",
-    "hi": "New"
+    "en": "Updated",
+    "hi": "अपडेटेड"
   },
   "tags": [
     "Offline-First",
-    "Religious",
-    "Book"
+    "Spirituality",
+    "Books",
+    "Reader",
+    "Multilingual",
+    "PWA"
   ],
   "shortDesc": {
-    "en": "Srimad Bhagawad Gita",
-    "hi": "श्रीमद भगवद गीता"
+    "en": "Read all 701 Bhagavad Gita verses like calm, unhurried stories in 24 languages—with audio, insights, and shareable quote cards.",
+    "hi": "701 भगवद गीता श्लोक 24 भाषाओं में शांत स्टोरी की तरह पढ़ो—ऑडियो, भावार्थ और शेयर करने लायक कोट कार्ड्स के साथ।"
   },
-  "thumbnail": "https://raw.githubusercontent.com/bp-atelier/GitaZ/main/storefront/cover.png",
-  "longDesc": {
-    "en": [
-      "Radhe Radhe, Jai Shri Krishna.",
-      "> Special thanks to",
-      "![credits](https://raw.githubusercontent.com/bp-atelier/GitaZ/main/storefront/credits.png)"
-    ],
-    "hi": [
-      "राधे राधे, जय श्री कृष्णा"
-    ]
-  },
-  "images": [
-    "https://raw.githubusercontent.com/bp-atelier/GitaZ/main/storefront/01-preview.png",
-    "https://raw.githubusercontent.com/bp-atelier/GitaZ/main/storefront/02.-chapters.png",
-    "https://raw.githubusercontent.com/bp-atelier/GitaZ/main/storefront/03-languages.png"
-  ],
   "releaseNotes": [
+    {
+      "version": "v1.0.2",
+      "date": "2026-12-31",
+      "notes": {
+        "en": "Polished Hindi UI localization and chapter metadata, plus refreshed BP Atelier storefront assets and copy.",
+        "hi": "हिन्दी UI और अध्याय डिटेल्स को और बेहतर किया गया, साथ ही नया BP Atelier स्टोरफ्रंट और स्क्रीनशॉट्स जोड़े गए।"
+      }
+    },
     {
       "version": "v1.0.1",
       "date": "2026-12-28",
       "notes": {
-        "en": "Storefront changes",
-        "hi": "स्टोरफ्रंट वाले बदलाव। "
+        "en": "Storefront updates.",
+        "hi": "स्टोरफ्रंट वाले बदलाव।"
       }
     },
     {
       "version": "v1.0.0",
       "date": "2026-12-27",
       "notes": {
-        "en": "Added new languages",
-        "hi": "नए भाषाओ को जोड़ा "
+        "en": "Added multi-language verse and insight packs.",
+        "hi": "नई भाषाओं के श्लोक और भावार्थ पैक जोड़े गए।"
       }
     }
   ],
   "reviews": [
     {
       "text": {
-        "en": "Story ke liye acche hein",
-        "hi": "Story ke liye acche hein"
+        "en": "Feels like a calm breathing room on my phone. The 9:16 quote cards and chapter mood shifts make reading the Gita a daily habit.",
+        "hi": "फ़ोन में एक शांत सुकून जैसा महसूस होता है। 9:16 कोट कार्ड्स और हर अध्याय का बदलता कलर मूड इसे रोज़ पढ़ने लायक बनाता है।"
       },
-      "author": "BP"
-    },
-    {
-      "text": {
-        "en": "Nice Themes",
-        "hi": "Nice Themes"
-      },
-      "author": "Also BP"
+      "author": "BP Atelier"
     }
   ]
 }
