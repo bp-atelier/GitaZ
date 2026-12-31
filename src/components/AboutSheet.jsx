@@ -26,7 +26,7 @@ const ABOUT_CONFIG = {
   backdropImage: `${import.meta.env.BASE_URL}arjuna-krishna-bg.jpg`,
   upiQrImage: `${import.meta.env.BASE_URL}upi-qr.png`,
   payeeName: 'Bishal Poonia',
-  upiId: '7742059898@PTYES',
+  upiId: '7742059898@ptsbi',
   paymentNote: 'Tip for GitaZ',
   supportedApps: 'GPay · PhonePe · Paytm · BHIM',
 };
