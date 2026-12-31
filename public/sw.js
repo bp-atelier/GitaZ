@@ -1,7 +1,9 @@
 /* GitaZ Service Worker */
-const CACHE_NAME = 'gitaz-shell-v2';
-const DATA_CACHE_NAME = 'gitaz-data-v2';
+const CACHE_NAME = 'gitaz-shell-v3';
+const DATA_CACHE_NAME = 'gitaz-data-v3';
 const BASE_PATH = new URL(self.registration.scope).pathname;
+const IS_LOCALHOST =
+  self.location.hostname === 'localhost' || self.location.hostname === '127.0.0.1';
 
 const APP_SHELL = [
   BASE_PATH,
@@ -53,8 +55,24 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Language data packs (data/*.json): stale-while-revalidate
+  // Language data packs (data/*.json): network-first on localhost for live QA,
+  // stale-while-revalidate in production for instant offline-first loads.
   if (url.pathname.startsWith(`${BASE_PATH}data/`)) {
+    if (IS_LOCALHOST) {
+      event.respondWith(
+        fetch(request, { cache: 'no-store' })
+          .then((response) => {
+            if (response.ok) {
+              const clone = response.clone();
+              caches.open(DATA_CACHE_NAME).then((cache) => cache.put(request, clone));
+            }
+            return response;
+          })
+          .catch(() => caches.match(request))
+      );
+      return;
+    }
+
     event.respondWith(
       caches.open(DATA_CACHE_NAME).then((cache) =>
         cache.match(request).then((cached) => {
