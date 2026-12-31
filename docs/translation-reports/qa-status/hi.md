@@ -25,10 +25,10 @@ Priority: **#1 — Complete Hindi to 100% error-free before moving to any other 
 | 18 | 78 | [x] | [x] | [ ] | 71 V + 53 I (spacing, OCR/punct typos) | Fixed (needs proofread) |
 
 ## Final Gate Checklist
-- [ ] `src/data/uiStrings.js` (`hi`) reviewed
-- [ ] `src/data/localizedMeta.js` (`hi`) reviewed (18 chapters + 29 tags)
+- [x] `src/data/uiStrings.js` (`hi`) reviewed (fixed `ज़ोर`, `कोट कार्ड`, `छोटा-सा`; 100% key parity with `en`)
+- [x] `src/data/localizedMeta.js` (`hi`) reviewed (18 chapters + 29 tags; fixed `विराट्`)
 - [x] Zero joined postposition/word-spacing errors across all 701 verses + 701 insights (`0` `-वाले`/`-वाला`/`-वाली`/`-लोग`/`-लोगों` hits, `0` non-pronoun oblique hits)
 - [x] Zero Bengali `৷` (`U+09F7`) or cross-script leaks (including `13-9` + 8 insight entries)
 - [x] `node scripts/validate-lang.mjs hi --strict` passes (`[PASS] hi`)
 - [x] `npm run build` passes (`dist/` built cleanly in 2.02s)
-- [ ] Browser visual QA done (dark & light, Ch 1 + Ch 13 overflow, InsightSheet, Share 9:16 & 1:1)
+- [x] Browser visual QA done (dark & light, Ch 1 spacing, Ch 12 split, Ch 13 `13.9` no overflow/leak, InsightSheet, Share 9:16 & 1:1; 0 console/network errors)
